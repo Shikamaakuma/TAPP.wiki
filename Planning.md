@@ -22,3 +22,8 @@ We decided to use a [KANBAN board](https://github.com/users/Shikamaakuma/project
 ## Review
 ## Done
 ## On Hold
+
+# Responsibilities (lead, deputy)
+* Team lead: wiedloli, kochma2
+* Server admins: kochma2, wiedloli
+* Recorder: pfeffma1, schoekai
