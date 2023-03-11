@@ -34,5 +34,8 @@ Example:
 - We discussed the first issues, opened and distributed them &rightarrow; https://github.com/Shikamaakuma/TAPP/issues
 - First milestone (ready to code) is set for 23.03.23
 - We spoke about how we should deal with the abscence of villidom &rightarrow; we will assign him issues when he is back, as it is an excused absence there will be no backlog for him
+- It is important not to stress members before the deadline is due, but we expect promised feature to be finished by then, unless otherwise communicated beforehand
+- If problems arise, communicate as early as possible
+- Own your mistakes &rightarrow; no assigments of guilt
 - kochma2 will open a WhatsApp group for our team
 - Next meeting: Thursday, 16.03.23      
