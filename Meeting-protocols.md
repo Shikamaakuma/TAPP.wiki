@@ -1,10 +1,10 @@
-# Meeting 10.03.2023, 18:00-20:10  
+## Meeting 10.03.2023, 18:00-20:10  
 **Location**: online (MS Teams)  
 **Attendee**: wiedloli, kochma2, pfeffma1, schoekai, gavrajos  
 **Excused**: villidom (military)  
 **Recorder**: pfeffma1  
 
-## Meeting discussion points  
+### Meeting discussion points  
 - Github setup
 - Kanban board (&rightarrow; [Projects tab](https://github.com/users/Shikamaakuma/projects/1))
 - Issues test  
