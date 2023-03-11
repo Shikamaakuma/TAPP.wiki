@@ -1,7 +1,8 @@
 # Meeting 10.03.2023, 18:00-20:10  
 **Location**: online (MS Teams)  
 **Attendee**: wiedloli, kochma2, pfeffma1, schoekai, gavrajos  
-**Excused**: villidom (military)
+**Excused**: villidom (military)  
+**Recorder**: pfeffma1  
 
 ## Meeting discussion points  
 - Github setup
@@ -12,6 +13,26 @@
   
 The use of the Kanban board, tech stack deciscions and responsilities were written down in our wiki &rightarrow; [Planning](https://github.com/Shikamaakuma/TAPP/wiki/Planning)
 
-- Coding and commit guidelines &rightarrow; [Guide lines](https://github.com/Shikamaakuma/TAPP/wiki/Guidelines)   
+- Coding and commit guidelines discussed and written down &rightarrow; [Guide lines](https://github.com/Shikamaakuma/TAPP/wiki/Guidelines)
+  
 
-to be continued...
+***
+  
+- wiedloli explained the concept of the app and showed some first mock-ups. The app should be able to be used for different sports but we will first focus on trampoline.
+Designed properly it should not be a problem to add a different sport at a later date.
+For each target jump (Zielsprung), one of which could be shown at a competitive meeting, there are different base jumps, which should be mastered first and are not necessarily part of the target jump (e.g. jump on the back for a target jump of a backflip). The trainer should be able to grade each of the base jumps for each athlet and would then be able to see, if the athlet is ready to show the target jump  
+
+Example:  
+**target jump**
+- base jump 1  score: 4
+- base jump 2  score: 8
+- base jump 3  score: 9   
+
+***
+- Short discussion about database setup &rightarrow; Group name (e.g. trampoline club XYZ), members with a role (athlet or trainer). For a trainer all the athlets in the same group would be visible.
+- In the fist phase the database will be populated by hand and not through the front end.
+- We discussed the first issues, opened and distributed them &rightarrow; https://github.com/Shikamaakuma/TAPP/issues
+- First milestone (ready to code) is set for 23.03.23
+- We spoke about how we should deal with the abscence of villidom &rightarrow; we will assign him issues when he is back, as it is an excused absence there will be no backlog for him
+- kochma2 will open a WhatsApp group for our team
+- Next meeting: Thursday, 16.03.23      
