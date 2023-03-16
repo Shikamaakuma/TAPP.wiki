@@ -22,11 +22,11 @@ We decided to use a [KANBAN board](https://github.com/users/Shikamaakuma/project
 * In Progress
   * Here are all issues, which are assigned and have started.
 * Review
-  * Here are the tasks, which are done by the assignee. Each issue has **one or two** reviewers assigned.
+  * Here are the tasks, which are done by the assignee. Each issue has **at least one** reviewer(s) assigned.
 * Done
   * Here are the tasks, which are marked as done by the reviewers.
 * On Hold
-  * Issues which were defined as "wontfix" are listed here.
+  * Issues which were defined as "wontfix" are listed here for now.
 
 # Responsibilities (lead, deputy)
 * Team lead: wiedloli, kochma2
