@@ -1,3 +1,13 @@
+## Meeting 16.03.2023, 10:00-11:35    
+**Location**: ZHAW TH 547  
+**Attendee**: wiedloli, kochma2, pfeffma1, schoekai   
+**Recorder**: pfeffma1
+### Meeting discussion points
+Main Points:    
+- Setup and Demo of Spring Boot
+- Discussion of competitor product: [gymtrackworld.com](https://gymtrackworld.com)  
+
+
 ## Meeting 10.03.2023, 18:00-20:10  
 **Location**: online (MS Teams)  
 **Attendee**: wiedloli, kochma2, pfeffma1, schoekai, gavrajos  
