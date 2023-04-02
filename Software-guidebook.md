@@ -142,6 +142,11 @@ antwortet werden:
 
 Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
 
+
+## System
+[[/images/structorizr/systemcontext.png|System Context Diagram]]
+## Container
+[[/images/structorizr/container.png|Container Diagram]]
 # External Interfaces
 Schnittstelle, insbesondere externe, sind oft die risikoreichsten Elemente einer Software. Es ist
 deshalb oft sinnvoll zusammenzufassen, welche Interfaces wie verwendet werden.  
