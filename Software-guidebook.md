@@ -145,7 +145,7 @@ Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
 
 ## System
 
-[[images/structorizr/systemcontext.png|System Context Diagram]]
+[[System Context Diagram|images/structorizr/systemcontext.png]]
 
 
 ## Container
