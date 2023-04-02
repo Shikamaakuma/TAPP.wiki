@@ -29,6 +29,12 @@ We decided to use a [KANBAN board](https://github.com/users/Shikamaakuma/project
   * Issues which were defined as "wontfix" are listed here for now.
 
 # Responsibilities (lead, deputy)
-* Team lead: wiedloli, kochma2
-* Server admins: kochma2, wiedloli
-* Recorder: pfeffma1, schoekai
+* Team lead: 42oli, kochma2
+* Server admins: kochma2, 42oli
+* Recorder: mp_zh, shikamaakuma
+
+# Branching Model
+* main - only for releases
+* dev - Feature branches will be merged onto this branch. Only allowed with Pull-Request!
+* feature - Feature branches need following format: [issue-number]_[name]
+
