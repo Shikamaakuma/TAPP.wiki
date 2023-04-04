@@ -1,3 +1,15 @@
+Meeting 02.04.2023, 14:00-17:00
+Location: online
+Attendee: wiedloli, kochma2, pfeffma1, gavrajos, schoekai (sick ==> partially online)
+Recorder: pfeffma1
+Meeting discussion points
+
+
+
+***
+
+
+
 ## Meeting 23.03.2023, 10:00-11:35
 **Location**: ZHAW TH 553   
 **Attendee**: wiedloli, kochma2, pfeffma1, gavrajos, schoekai (sick ==> partially online)  
@@ -5,23 +17,22 @@
 ### Meeting discussion points
 - Setup/Codebase shown
 - Documentation shown
-Documentation standard is not met:  
+Documentation standard is not met:
 
+> Project Definition
+> Product outline, defining requirements, identifying risks -> (Structure from Software Guidebook (see Moodle Downloads))
+>* Initial Set of Features -> As small as possible (as Tickets defined)
+>* Estimating expenses and planning, setting up management and development tools
+>Initial Infrastructure
+>* Deployment Infrastructure ordered/organized
+>* Basic Project Skeleton Setup (Git Repo)
+>* Build Pipeline -> Continuous Deployment (final goal), Static Code Analysis (SonarQube/Sonar Cloud)
+>* Automated Testing (Unit-, Integration-, UI-Testing) -> Test Coverage
+>* Collaboration Tools -> Kanban Board, Chat, Wiki for Documentation
+  
+Must be met for next sprint demo.
 ***
 
-**Project Definition**
-* Product outline, defining requirements, identifying risks -> (Structure from Software Guidebook (see Moodle Downloads))
-* Initial Set of Features -> As small as possible (as Tickets defined)
-* Estimating expenses and planning, setting up management and development tools  
-**Initial Infrastructure**
-* Deployment Infrastructure ordered/organized
-* Basic Project Skeleton Setup (Git Repo)
-* Build Pipeline -> Continuous Deployment (final goal), Static Code Analysis (SonarQube/Sonar Cloud)
-* Automated Testing (Unit-, Integration-, UI-Testing) -> Test Coverage
-* Collaboration Tools -> Kanban Board, Chat, Wiki for Documentation
-
-**especially structure from Software Guidebook**
- 
 
 ## Meeting 16.03.2023, 10:00-11:35    
 **Location**: ZHAW TH 547  
