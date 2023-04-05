@@ -1,14 +1,24 @@
-Meeting 02.04.2023, 14:00-17:00
-Location: online
-Attendee: wiedloli, kochma2, pfeffma1, gavrajos, schoekai (sick ==> partially online)
+## Meeting 02.04.2023, 14:00-16:40  
+Location: online  
+Attendee: wiedloli, kochma2, pfeffma1, gavrajos, schoekai, villidom 
 Recorder: pfeffma1
-Meeting discussion points
-
-
+### Meeting discussion points
+- Finished project outline and uploaded it
+- Discussion about code base -> ready to code is met. Detail have to be changed.
+- Mock-up presentation -> they look good
+- Branching strategy discussed -> wiki entry
+- Milestone for next Thursday defined
+- Discussion of issues and update of what everybody is working on at the moment
 
 ***
-
-
+## Meeting 30.03.2023, 10:30-11:35  
+Location: ZHAW TH 547  
+Attendee: wiedloli, kochma2, pfeffma1, schoekai
+Excused: villidom 
+### Meeting discussion points
+- Discussion about what has to be finished by next Thursday
+- Various smaller discussion points
+- Update on what everybody is working on at the moment
 
 ## Meeting 23.03.2023, 10:00-11:35
 **Location**: ZHAW TH 553   
