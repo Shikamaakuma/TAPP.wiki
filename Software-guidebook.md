@@ -22,37 +22,36 @@ wirtschaftliche oder organisatorische Ziele)
 >
 >Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
 
-# Quality Attributes (non-functional requirements)
->In dieser Sektion sollen die qualitativen Attribute und nicht funktionalen Anforderungen definiert
-werden. Folgende Fragen sollten beantwortet werden:
->- Welche Qualitätsattribute sollen die Software/das System erfüllen?
->- Sind die Qualitätsattribute SMART (specific, measurable, achievable, relevant, timely)?
->- Gibt es Attribute, die üblicherweise als gegeben betrachtet werden explizit ausgenommen
-sind?
->- Sind alle Attribute und Anforderungen realistisch?
->
->Hier einige typische Qualitätsattribute/Anforderungen, die definiert werden sollten (nicht immer
-alle erforderlich):
->- Performance (Latenz, Durchsatz),
->- Skalierbarkeit (Daten-, Umsatz-Volumen),
->- Verfügbarkeit (erforderliche Uptime, erlaubte Downtime, maintenance windows,...),
->- Security (authentication, authorization, confidentiality, ...),
->- Erweiterbarkeit,
->- Flexibilität,
->- Nachverfolgbarkeit (Auditing),
->- Monitoring & Management,
->- Zuverlässigkeit,
->- Failover/Disaster Recovery Ziele,
->- Interoperabilität,
->- rechtliche und regulatorische Anforderungen,
->- Internationalisierung,
->- Zugänglichkeit,
->- Benutzerfreundlichkeit,
->- ...
->
->Eine einfache Auflistung mit präziser Definition, die keinen Spielraum für Interpretation lässt, soll-
-te ausreichen. Es sind nicht immer alle Anforderungen sinnvoll bzw. erforderlich.
-Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
+# Qualitäts Attribute
+## Performanz
+Mit 50 gleichzeitigen Benutzern sollten Seiten und Requests innerhalb von einer Sekunde geladen und behandelt werden.
+##  Skalierbarkeit
+TAPP sollte mindestens folgende Datenmengen handhaben können:
+>- 100 gleichzeitigen Benutzer
+>- 1000 Benutzer Total
+>- 100 Sportarten
+>- 200'000 Techniken
+## Verfügbarkeit
+TAPP sollte eine 95% Verfügbarkeit haben.
+## Security
+TAPP muss mindestens einen Role-Based Access für verschiedene Organisationen zur verfügung stellen.  
+## Erweiterbarkeit
+Es muss möglich sein in TAPP innerhalb von 2 Minuten neue Sportarten, Benutzer oder Techniken zu erfassen.
+Für ein detailierteres RBAC / mehr Sprachen sollte geplant werden.
+## Zuverlässigkeit
+Die Daten, die TAPP zur verfügung stellt, müssen alle dem Entsprechen, wie sie eingespiesen wurden. Wir können aber die Korrektheit der Daten nicht garantieren, da viele Daten von Benutzern eingegeben werden.
+## Failover/Disaster Recovery Ziele
+TAPP sollte immer ein Backup auf einem separatem physischen Gerät haben, dass höchstens 24 Stunden alt ist.
+## Internationalisierung
+TAPP wird zu beginn nur auf Englisch angeboten. 
+## Zugänglichkeit,
+TAPP muss als WebApp auf Workstations, Laptops, Handys und Tablets dargestellt werden können und über das Internet erreichbar sein. Folgende Browser sollen in betracht gezogen werden:
+>- Chrome
+>- Firefox
+>- Opera
+>- Edge
+>- Safari
+
 
 # Constraints
 >Software wird in der realen Welt eingesetzt, in welcher sie oft gewisse Beschränkungen ausge-
