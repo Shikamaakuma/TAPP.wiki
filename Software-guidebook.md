@@ -1,26 +1,41 @@
 # Context
->Dieser erste Teil des Dokuments beschreibt grob die Idee des Produktes und das Umfeld des
-Produktes. Dieses Kapitel muss nicht lang sein (halbe bis max. 2 Seiten) und sollte folgende
-Fragen beantworten:  
->- Um was geht es bei der Software, dem Produkt, dem System?
->- Was wird produziert?
->- Wie passt es ins bestehende Umfeld?
->- Wer verwendet die Software? (Aktoren, Anwender, Rollen, ...)  
->
->Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
+>TAPP is a web-app for trainers of groups or clubs. It enables its users to see the skill level
+of all of the groups members, which skills everyone is currently training on an which they already
+mastered. The goal hereby is to create a simple overview and a platform for trainers to
+successfully and reliably communicate the progress of trainees to their colleagues.
+>At least in its first version, TAPP will be created as a web-app, meaning that the trainers
+can simply log into it within a browser on any device they choose.
+>There are already different apps available to assist in sport related training. Most of them
+are focused on self-training, though. Another app is rather pricey, and targets the professional
+environment. TAPP targets hobby and half-professional clubs and groups.
+>TAPP can be used for example by a Trampoline-Club training, or a group of friends that go out
+to climb together every week.
 
 # Objectives and functional overview
->Auch wenn es nicht das Ziel des Guidebooks ist, die Funktionalität im Detail zu beschreiben, ist
-es sinnvoll die Hauptziele und Hauptfunktionen kurz zu benennen. Die Details werden dann in
-den User-Stories beschrieben. Referenzen auf bestehende Dokumentation sollen verwendet
-werden (Link zu User Stories).  
-Dieses Kapitel sollte folgende Fragen beantworten:
->- Ist allen Teilnehmern klar, was das System, die Software macht?
->- Welche Funktionen sind essentiell für den Erfolg des Produkts
->- Wann ist es ein Erfolg? Welche Ziele müssen erreicht werden? (quantitative technische,
-wirtschaftliche oder organisatorische Ziele)  
->
->Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
+>TAPP offers a web interface for trainers of a group. There is an overview over all members, an
+overview over all skills, a detailed view for each member and skill, and a training-mode. In the
+member overview, only the most important details of each member are shown, and members can be
+added or removed. On a member's detail view on the other hand, the trainer can see which skills
+this member already learned, is currently learning, and a roadmap as to which skills are planned
+to be looked at in the next few weeks/months. Similarly, the skills have an overview and a detail
+view. In the overview, new skills can be entered, or old ones edited. In a skill's detail view,
+the trainer can see a better description to the skill, which skills would be a good base to
+properly master this one, and possible extensions of this skill. To make a simple example:
+To master the skill "back-flip tucked" on the trampoline, a trainee should first be proficient
+in the skill "tuck jump", and after mastering "back-flip tucked" the trainee could start looking
+at "double back-flip tucked".
+>To give the trainers even more insight, there will be more information in a skill, if it is accessed
+from a member. Each member has a proficiency level in each skill, and possibly some comments to some
+of them. This level can be changed over time and tells the trainer what could help the trainee
+the most.
+>The training-mode in TAPP allows a trainer to select a subset of members to create a session. In
+such a session, the detail view of one selected member is shown. With a swipe on a phone, or the
+press of a key/button switches the view to the next member. The trainer can directly access the
+skills from these views, make comments, and set the proficiency level for the respective member.
+>TAPP is a success, if the trainers gain more over- and insight about their group, and streamlines
+their time spent during training. Financially, TAPP needs to reach many groups and clubs to be
+valuable. This is achieved by making it possible to enter new skills and having a default set of
+skills for several different sports.
 
 # Qualitäts Attribute
 ## Performanz
