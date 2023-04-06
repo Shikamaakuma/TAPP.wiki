@@ -1,18 +1,21 @@
 # Context
->TAPP is a web-app for trainers of groups or clubs. It enables its users to see the skill level
+TAPP is a web-app for trainers of groups or clubs. It enables its users to see the skill level
 of all of the groups members, which skills everyone is currently training on an which they already
 mastered. The goal hereby is to create a simple overview and a platform for trainers to
 successfully and reliably communicate the progress of trainees to their colleagues.
->At least in its first version, TAPP will be created as a web-app, meaning that the trainers
+
+At least in its first version, TAPP will be created as a web-app, meaning that the trainers
 can simply log into it within a browser on any device they choose.
->There are already different apps available to assist in sport related training. Most of them
+
+There are already different apps available to assist in sport related training. Most of them
 are focused on self-training, though. Another app is rather pricey, and targets the professional
 environment. TAPP targets hobby and half-professional clubs and groups.
->TAPP can be used for example by a Trampoline-Club training, or a group of friends that go out
+
+TAPP can be used for example by a Trampoline-Club training, or a group of friends that go out
 to climb together every week.
 
 # Objectives and functional overview
->TAPP offers a web interface for trainers of a group. There is an overview over all members, an
+TAPP offers a web interface for trainers of a group. There is an overview over all members, an
 overview over all skills, a detailed view for each member and skill, and a training-mode. In the
 member overview, only the most important details of each member are shown, and members can be
 added or removed. On a member's detail view on the other hand, the trainer can see which skills
@@ -24,15 +27,18 @@ properly master this one, and possible extensions of this skill. To make a simpl
 To master the skill "back-flip tucked" on the trampoline, a trainee should first be proficient
 in the skill "tuck jump", and after mastering "back-flip tucked" the trainee could start looking
 at "double back-flip tucked".
->To give the trainers even more insight, there will be more information in a skill, if it is accessed
+
+To give the trainers even more insight, there will be more information in a skill, if it is accessed
 from a member. Each member has a proficiency level in each skill, and possibly some comments to some
 of them. This level can be changed over time and tells the trainer what could help the trainee
 the most.
->The training-mode in TAPP allows a trainer to select a subset of members to create a session. In
+
+The training-mode in TAPP allows a trainer to select a subset of members to create a session. In
 such a session, the detail view of one selected member is shown. With a swipe on a phone, or the
 press of a key/button switches the view to the next member. The trainer can directly access the
 skills from these views, make comments, and set the proficiency level for the respective member.
->TAPP is a success, if the trainers gain more over- and insight about their group, and streamlines
+
+TAPP is a success, if the trainers gain more over- and insight about their group, and streamlines
 their time spent during training. Financially, TAPP needs to reach many groups and clubs to be
 valuable. This is achieved by making it possible to enter new skills and having a default set of
 skills for several different sports.
