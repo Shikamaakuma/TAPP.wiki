@@ -43,7 +43,7 @@ their time spent during training. Financially, TAPP needs to reach many groups a
 valuable. This is achieved by making it possible to enter new skills and having a default set of
 skills for several different sports.
 
-# Qualitäts Attribute
+# Qualitätsattribute
 ## Performanz
 Mit 50 gleichzeitigen Benutzern sollten Seiten und Requests innerhalb von einer Sekunde geladen und behandelt werden.
 ##  Skalierbarkeit
@@ -65,7 +65,7 @@ Die Daten, die TAPP zur Verfügung stellt, müssen alle dem Entsprechen, wie sie
 TAPP sollte immer ein Backup auf einem separatem physischen Gerät haben, dass höchstens 24 Stunden alt ist.
 ## Internationalisierung
 TAPP wird zu Beginn nur auf Englisch angeboten. 
-## Zugänglichkeit,
+## Zugänglichkeit
 TAPP muss als WebApp auf Workstations, Laptops, Handys und Tablets dargestellt werden können und über das Internet erreichbar sein. Folgende Browser sollen in betracht gezogen werden:
 >- Chrome
 >- Firefox
