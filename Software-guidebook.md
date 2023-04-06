@@ -20,7 +20,7 @@ overview over all skills, a detailed view for each member and skill, and a train
 member overview, only the most important details of each member are shown, and members can be
 added or removed. On a member's detail view on the other hand, the trainer can see which skills
 this member already learned, is currently learning, and a roadmap as to which skills are planned
-to be looked at in the next few weeks/months. Similarly, the skills have an overview and a detail
+to be looked at in the next few weeks/months. Similarly, the skills have an overview [View Skills](https://github.com/Shikamaakuma/TAPP/wiki/Project-definition#uc03-view-skills) and a detail
 view. In the overview, new skills can be entered, or old ones edited. In a skill's detail view,
 the trainer can see a better description to the skill, which skills would be a good base to
 properly master this one, and possible extensions of this skill. To make a simple example:
@@ -28,7 +28,7 @@ To master the skill "back-flip tucked" on the trampoline, a trainee should first
 in the skill "tuck jump", and after mastering "back-flip tucked" the trainee could start looking
 at "double back-flip tucked".
 
-To give the trainers even more insight, there will be more information in a skill, if it is accessed
+To give the trainers even more insight, there will be more information in a skill if it is accessed
 from a member. Each member has a proficiency level in each skill, and possibly some comments to some
 of them. This level can be changed over time and tells the trainer what could help the trainee
 the most.
