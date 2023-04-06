@@ -34,7 +34,7 @@ TAPP sollte mindestens folgende Datenmengen handhaben können:
 ## Verfügbarkeit
 TAPP sollte eine 95% Verfügbarkeit haben.
 ## Security
-TAPP muss mindestens einen Role-Based Access für verschiedene Organisationen zur verfügung stellen.  
+TAPP muss mindestens einen Role-Based Access für verschiedene Organisationen zur Verfügung stellen.  
 ## Erweiterbarkeit
 Es muss möglich sein in TAPP innerhalb von 2 Minuten neue Sportarten, Benutzer oder Techniken zu erfassen.
 Für ein detailierteres RBAC / mehr Sprachen sollte geplant werden.
