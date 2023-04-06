@@ -33,8 +33,3 @@ We decided to use a [KANBAN board](https://github.com/users/Shikamaakuma/project
 * Server admins: kochma2, 42oli
 * Recorder: mp_zh, shikamaakuma
 
-# Branching Model
-* main - only for releases
-* dev - Feature branches will be merged onto this branch. Only allowed with Pull-Request!
-* feature - Feature branches need following format: [issue-number]_[name]
-
