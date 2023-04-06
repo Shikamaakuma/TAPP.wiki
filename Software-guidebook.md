@@ -75,7 +75,7 @@ TAPP muss als WebApp auf Workstations, Laptops, Handys und Tablets dargestellt w
 >- Safari
 
 # Constraints
-## Zeit,
+## Zeit
 Ein Prototyp der Webapp sollte bis 28.05. stehen.
 ## Grösse des Entwicklungsteams
 Es arbeiten zur Zeit 6 Entwickler am Projekt.
