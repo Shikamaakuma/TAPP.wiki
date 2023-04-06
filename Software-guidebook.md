@@ -74,29 +74,13 @@ TAPP muss als WebApp auf Workstations, Laptops, Handys und Tablets dargestellt w
 >- Edge
 >- Safari
 
-
 # Constraints
->Software wird in der realen Welt eingesetzt, in welcher sie oft gewisse Beschränkungen ausge-
-setzt ist. Diese sind typischerweise von aussen vorgegeben und definieren den Rahmen in wel-
-chem das Projekt sich bewegen kann. Auch hier sollte eine einfache Auflistung reichen.  
->
->Beispiele für Einschränkungen sind:
->- Zeit,
->- Budget und Ressourcen
->- Technologievorgaben
->- Ziel-Plattform
->- Bestehende Systeme und Integrationsstandards
->- lokale Standards
->- öffentliche Standards (HTTP, REST, WSDL, ...)
->- Standardprotokolle
->- Standard Nachrichtenformate
->- Grösse des Entwicklungsteams
->- Kompetenzprofil des Entwicklungsteams
->- taktische oder strategische Produkte
->- politische Einschränkungen
->- etc.
->
->Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
+## Zeit,
+Ein Prototyp der Webapp sollte bis 28.05. stehen.
+## Grösse des Entwicklungsteams
+Es arbeiten zur Zeit 6 Entwickler am Projekt.
+## Finanzielle Einschränkungen:
+Es wird grundsätzlich mit Opensource/Free/von der ZHAW zur Verfügung gestellten Resourcen gearbeitet. Ansonsten haben wir keine finanziellen Mittel.
 
 # Principles
 >Dieses Kapitel beinhaltet eine Liste von Softwareentwickungsprinzipien, die in diesem Projekt
