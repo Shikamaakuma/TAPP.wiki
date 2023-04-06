@@ -33,6 +33,7 @@ from a member. Each member has a proficiency level in each skill, and possibly s
 of them. This level can be changed over time and tells the trainer what could help the trainee
 the most.
 
+Also see [Training-Session](https://github.com/Shikamaakuma/TAPP/wiki/Project-definition#uc01-run-training-session)  
 The training-mode in TAPP allows a trainer to select a subset of members to create a session. In
 such a session, the detail view of one selected member is shown. With a swipe on a phone, or the
 press of a key/button switches the view to the next member. The trainer can directly access the
