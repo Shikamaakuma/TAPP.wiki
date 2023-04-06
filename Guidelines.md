@@ -8,3 +8,8 @@
 * Commit message: as short as possible, as long as needed
 * local build with test before commit
 * Check changes before commit (Take care with auto format)
+
+# Branching Model
+* main - only for releases
+* dev - Feature branches will be merged onto this branch. Only allowed with Pull-Request!
+* feature - Feature branches need following format: [issue-number]_[name]
