@@ -25,7 +25,7 @@ __Main Success Scenario:__
 2. The coach adjusts the order of the athletes if needed.
 3. The coach selects the current skill.
 4. The coach selects the current athlete.
-5. The coach adjust the skill of an athlete.  
+5. The coach adjusts the skill of an athlete.  
 _The Coach repeats steps 3-5 when needed._
 6. The coach ends the training session.
 7. The system presents an overview of the training session.
@@ -49,6 +49,49 @@ __Technology and Data Variations List:__
 
 ### UC02: Plan training session
 The 
+
+### UC03: View skills
+__Scope:__ TAPP  
+__Level:__ User Scope  
+__Primary Actor:__ Coach  
+__Stakeholder and Interets:__
+- __Coach:__ Wants to have overview of the skills and be able to change existing or register new skills
+
+__Preconditions__: The team has received a license
+
+__Success Guarantee__: The skills are shown, added or changed.
+__Main Success Scenario:__
+1. The system presents all default skills for this sport and all additionally registered skills.
+2. The coach can choose to view or edit existing skills.
+3. The coach can choose to add or remove a skill.
+_The coach repeats steps 2 & 3 as often as needed._
+
+__Extensions__
+- __2.a The coach views an existing skill.__
+  1. The system presents the details to the selected skill. The details include:
+    - The name of the skill
+    - (optional) A closer description of the skill
+    - All skills on which this one builds upon
+    - All skills that build on this skill
+- __2.b The coach edits an existing skill.__
+  1. The system presents the details to the selected skill as in 2.a.
+  2. The coach can edit the name and description of the skill.
+  3. The coach can select or deselect skills from the list of all available skills on which this one builds upon.
+  4. The coach can select or deselect skills from the list of all available skills  that build on this skill.
+  _The coach repeats steps 1-4 if needed._
+  5. The coach saves the changes.
+  6. The system persists the changes.
+- __3.a The coach views an existing skill.__
+  1. The coach adds a new skill.
+  2. The system presents a wizard to gather all info about the new skill (see 2.a -> details).
+  3. the coach enters all info to the skill.
+  4. the coach saves the new skill.
+  5. the system persists the changes.
+- __3.b The coach views an existing skill.__
+  1. The coach removes a skill.
+  2. The system presents a prompt whether the coach is certain to delete the skill.
+  3. the coach confirms the prompt.
+  4. the system persists the changes.
 
 
 ## Additional Requirements (FURPS+)
