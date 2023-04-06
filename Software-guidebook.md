@@ -37,13 +37,13 @@ TAPP sollte eine 95% Verfügbarkeit haben.
 TAPP muss mindestens einen Role-Based Access für verschiedene Organisationen zur Verfügung stellen.  
 ## Erweiterbarkeit
 Es muss möglich sein in TAPP innerhalb von 2 Minuten neue Sportarten, Benutzer oder Techniken zu erfassen.
-Für ein detailierteres RBAC / mehr Sprachen sollte geplant werden.
+Für ein detaillierteres RBAC / mehr Sprachen sollte geplant werden.
 ## Zuverlässigkeit
-Die Daten, die TAPP zur verfügung stellt, müssen alle dem Entsprechen, wie sie eingespiesen wurden. Wir können aber die Korrektheit der Daten nicht garantieren, da viele Daten von Benutzern eingegeben werden.
+Die Daten, die TAPP zur Verfügung stellt, müssen alle dem Entsprechen, wie sie eingespiesen wurden. Wir können aber die Korrektheit der Daten nicht garantieren, da viele Daten von Benutzern eingegeben werden.
 ## Failover/Disaster Recovery Ziele
 TAPP sollte immer ein Backup auf einem separatem physischen Gerät haben, dass höchstens 24 Stunden alt ist.
 ## Internationalisierung
-TAPP wird zu beginn nur auf Englisch angeboten. 
+TAPP wird zu Beginn nur auf Englisch angeboten. 
 ## Zugänglichkeit,
 TAPP muss als WebApp auf Workstations, Laptops, Handys und Tablets dargestellt werden können und über das Internet erreichbar sein. Folgende Browser sollen in betracht gezogen werden:
 >- Chrome
