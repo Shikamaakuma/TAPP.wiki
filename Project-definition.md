@@ -69,10 +69,10 @@ _The coach repeats steps 2 & 3 as often as needed._
 __Extensions__
 - __2.a The coach views an existing skill.__
   1. The system presents the details to the selected skill. The details include:
-    - The name of the skill
-    - (optional) A closer description of the skill
-    - All skills on which this one builds upon
-    - All skills that build on this skill
+      * The name of the skill
+      * (optional) A closer description of the skill
+      * All skills on which this one builds upon
+      * All skills that build on this skill
 - __2.b The coach edits an existing skill.__
   1. The system presents the details to the selected skill as in 2.a.
   2. The coach can edit the name and description of the skill.
