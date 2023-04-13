@@ -63,7 +63,7 @@ __Success Guarantee__: The skills are shown, added or changed.
 __Main Success Scenario:__
 1. The system presents all default skills for this sport and all additionally registered skills.
 2. The coach can choose to view or edit existing skills.
-3. The coach can choose to add or remove a skill.
+3. The coach can choose to add or remove a skill.  
 _The coach repeats steps 2 & 3 as often as needed._
 
 __Extensions__
