@@ -19,7 +19,7 @@ __Stakeholder and Interets:__
 
 __Preconditions__: The coach has registered his team and added all skills and athletes. 
 He defined a training session and the participants.  
-__Success Guarantee__: The skills of the athletes are adjusted.
+__Success Guarantee__: The skills of the athletes are adjusted.  
 __Main Success Scenario:__
 1. The system presents all athletes participating in the training.
 2. The coach adjusts the order of the athletes if needed.
@@ -66,7 +66,7 @@ __Stakeholder and Interets:__
 
 __Preconditions__: The team has received a license
 
-__Success Guarantee__: The skills are shown, added or changed.
+__Success Guarantee__: The skills are shown, added or changed.  
 __Main Success Scenario:__
 1. The system presents all default skills for this sport and all additionally registered skills.
 2. The coach can choose to view or edit existing skills.
