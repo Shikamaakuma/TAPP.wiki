@@ -21,11 +21,11 @@ __Preconditions__: The coach has registered his team and added all skills and at
 He defined a training session and the participants.  
 __Success Guarantee__: The skills of the athletes are adjusted.
 __Main Success Scenario:__
-1. The system presents all athlete participating in the training.
+1. The system presents all athletes participating in the training.
 2. The coach adjusts the order of the athletes if needed.
-3. The coach selects the current skill.
-4. The coach selects the current athlete.
-5. The coach adjusts the skill of an athlete.  
+3. The coach selects the current athlete.
+4. The coach selects the current skill.
+5. The coach adjusts the skill's level/progression for an athlete.  
 _The Coach repeats steps 3-5 when needed._
 6. The coach ends the training session.
 7. The system presents an overview of the training session.
@@ -33,13 +33,20 @@ _The Coach repeats steps 3-5 when needed._
 __Extensions__
 - __3-5.a The coach adds another participant.__
   1. The coach selects if he wants to add an existing or non-existing participant.
-  2. The coach selects the participant or enters an new one.
+  2. The coach selects the participant or enters a new one.
   3. The system adds the new participant to the training session.
 
 - __3-5.b The coach adds another skill.__
     1. The coach selects if he wants to add an existing or non-existing skill.
     2. The coach selects the skill or enters an new one.
     3. The system adds the new skill to the training session.
+
+- __8. The System allows for post-Training evaluation__
+    1. The coach selects an athlete.
+    2. The coach adjusts the progression on 0-all skills for this athlete.
+    3. The coach leaves a comment to 0-all skills for this athlete.
+    4. The coach leaves an overall comment to the athlete.  
+    __The coach repeats steps 1-4 as often as needed.__
 
 __Special Requirements__:
 - The system synchronizes changes instantly for multiple coaches.
