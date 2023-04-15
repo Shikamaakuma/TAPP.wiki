@@ -1,3 +1,24 @@
+## Meeting 13.04.2023, 10:00-11:50  
+Location: ZHAW TH 547  
+Attendee: wiedloli, kochma2, pfeffma1, schoekai
+Excused: villidom 
+Recorder: pfeffma1
+### Meeting discussion points
+- Worked on Jenkins Integration for CD -> is working
+- What everybody is working on
+- Test db on Github is working
+- detail questions regarding e.g. score.
+- prepare for meeting 20.04. with com lecturer
+
+## Meeting 06.04.2023, 10:00-11:50  
+Location: ZHAW TH 547  
+Attendee: wiedloli, kochma2, pfeffma1, schoekai, villidom 
+Recorder: pfeffma1
+### Meeting discussion points
+- What everybody is working on
+- db overhaul -> sketch in teams
+
+
 ## Meeting 02.04.2023, 14:00-16:40  
 Location: online  
 Attendee: wiedloli, kochma2, pfeffma1, gavrajos, schoekai, villidom 
