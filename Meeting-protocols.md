@@ -1,3 +1,25 @@
+## Meeting 18.04.2023, 18:00-18:15 
+Location: online  
+Attendee: kochma2, pfeffma1, schoekai, wiedloli, gavrajos 
+Recorder: pfeffma1
+### Meeting discussion points
+- Backend should be ready for basic functionality
+- Deployment should be as one jar-File
+- Frontend will be linked by tomorrow
+- Basic functionality: Athletes or Skills overview and possiblity to add additional data sets
+- Next meeting with gavrajos, pfeffma1 and schoekai tomorrow 17:00
+- Later meeting with kochma2 as need if deployment NOK
+
+## Meeting 17.04.2023, 18:00-18:30 
+Location: online  
+Attendee: kochma2, pfeffma1, schoekai
+Recorder: pfeffma1
+### Meeting discussion points
+- Frontend functionality till Thursday
+- Backend has basic functionality working
+- Additional functionality determined and new issues created 
+- We need another meeting tomorrow with frontend team -> 18:00
+
 ## Meeting 13.04.2023, 10:00-11:50  
 Location: ZHAW TH 547  
 Attendee: wiedloli, kochma2, pfeffma1, schoekai
