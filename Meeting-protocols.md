@@ -1,9 +1,9 @@
 ## Meeting 20.04.2023, 10:00 - 11:40
 
 Location: ZHAW TH 547 
-Attendee: kochma2, pfeffma1, wiedloli, villidom   Recorder: pfeffma1
+Attendee: kochma2, pfeffma1, wiedloli, villidom   Recorder: pfeffma1  
 Excused: schoekai
-Meeting discussion points
+### Meeting discussion points  
 - Minimalistic frontend has been shown
 - It is not ideal, that the jar gets built twice but would be acceptable if defined as known limitation
 - We need a written down retroperspective and who is responsible for which point of improvment
@@ -14,8 +14,8 @@ Meeting discussion points
 ## Meeting 19.04.2023, 17:10 - too long
 
 Location: online
-Attendee: kochma2, pfeffma1, schoekai, gavrajos Recorder: pfeffma1
-Meeting discussion points
+Attendee: kochma2, pfeffma1, schoekai, gavrajos Recorder: pfeffma1  
+### Meeting discussion points
 - Dicussion and implementation of a simple frontend  
 - Wouldn't run with flutter but with Spring for the moment
 - new application.properties on the server for deployment
