@@ -1,6 +1,29 @@
+## Meeting 01.05.2023, 21:00 - 21:35
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai   Recorder: pfeffma1 
+### Meeting discussion points
+- kochma2 informs that the deployment to the server with the new Flutter functionality was successfull
+- schoekai and pfeffma1 inform of the task they have to have done by wednesday (issues 46-50)
+- pfeffma1 had a few questions regarding the API (issue 49)
+- villidom will work on the frontend on wednesday
+- wiedloli and kochma2 will work on the documentation until Thursday
+- Next Meeting for frontend-backend integration: Wednesday, 17:00  
+
+
+## Meeting 27.04.2023, 10:00 - 11:40
+
+Location: ZHAW TH 547  
+Attendee: kochma2, pfeffma1, wiedloli, villidom, gavrajos, schoekai   Recorder: pfeffma1 
+### Meeting discussion points
+- wiedloli shows the Flutter frontend
+- schoekai, villidom and pfeffma1 discuss missing API functionality
+- villidom, kochma2 and wiedloli discuss the deployment with Flutter to the server
+- gavrajos will have a meeting with villidom within the next week so he can get an overview of Flutter
+
 ## Meeting 20.04.2023, 10:00 - 11:40
 
-Location: ZHAW TH 547 
+Location: ZHAW TH 547   
 Attendee: kochma2, pfeffma1, wiedloli, villidom   Recorder: pfeffma1  
 Excused: schoekai
 ### Meeting discussion points  
