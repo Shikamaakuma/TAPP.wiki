@@ -31,5 +31,5 @@ We decided to use a [KANBAN board](https://github.com/users/Shikamaakuma/project
 # Responsibilities (lead, deputy)
 * Team lead: 42oli, kochma2
 * Server admins: kochma2, 42oli
-* Recorder: mp_zh, shikamaakuma
+* Recorder: pfeffma1, shikamaakuma
 
