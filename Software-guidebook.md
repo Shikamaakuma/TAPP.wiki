@@ -279,7 +279,7 @@ den geprüft?
 >
 >Die Beschreibung soll kurzgehalten werden (1 Abschnitt pro Entscheidung)
 
-Für das automatische Deployment setzen wir auf eine Kombination von Github Actions und Jenkins. Der Einsatz von Jenkins war nicht unumstritten, da viele,  oder sogar alle, der Funktionalitäten auch mit Github Actions möglich wären.  
+Für das automatische Deployment setzen wir auf eine Kombination von Github Actions und Jenkins. Der Einsatz von Jenkins war nicht unumstritten, da viele,  oder sogar alle, der Funktionalitäten auch mit Github Actions möglich wären. Da schon Erfahrung mit Jenkins im Team vorhanden ist, haben wir uns entschieden auch Jenkins einzusetzen. Da das automatische Deployment so funktioniert, sahen wir keinen Grund mehr nur noch auf Github Actions zu setzen.  
 
 Als Frontend setzen wir Flutter ein. Ursprünglich wollten wir Node.js einsetzen, waren dann aber unsicher, ob wir überhaupt ein zusätzliches Frontend benötigen. Es ist ja auch möglich die View direkt mit Spring Boot zu erstellen, was wir für einen ersten Test auch gemacht haben. Da ein Teammitglied sich für Flutter als Frontend eingesetzt hat, und auch entsprechende Erfahrung damit besitzt, haben wir uns schliesslich dafür entschieden, nachdem ein Test damit erfolgreich verlaufen ist. Vorteil dabei ist, dass die Bedienoberfläche ohne grossen zusätzlichen Aufwand gut aussieht.    
 
