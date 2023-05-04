@@ -287,7 +287,9 @@ Für die Datenbank wird PostgreSQL verwendet. Alle Teammitglieder haben Erfahung
   
 Spring Boot wird als Framework verwendet. Es ist gut dokumentiert, wird sehr häufig eingesetzt (viele Tutorials etc.) und erleichtert das Erstellen einer REST-Schnittstelle und die Kommunikation mit der Datenbank.
    
-Als Backend-Programmiersprache wird Java 17 verwendet. Alle Teammitglieder sind vertraut damit und es gibt gute Frameworks dafür.   
+Als Backend-Programmiersprache wird Java 17 verwendet. Alle Teammitglieder sind vertraut damit und es gibt gute Frameworks dafür.  
+
+Unsere App soll als Web-App entwickelt werden. Dies ermöglicht einen unkomplizierten Einsatz auf allen Geräten, die über einen Browser und eine Internetverbindung verfügen.
 
 
 
