@@ -280,3 +280,14 @@ den geprüft?
 >Die Beschreibung soll kurzgehalten werden (1 Abschnitt pro Entscheidung)
 
 
+Für die Kommunikation zwischen zwischen Frontend und Backend setzen wir auf eine REST Schnittstelle. Sie ermöglicht den flexiblen Einsatz von anderen Frontends, lässt sich gut testen ohne Frontend z.B. über Postman. Dokumentation ist einfach möglich (IntelliJ -> Actions for URL -> show of all endpoints of module)
+  
+Für die Datenbank wird PostgreSQL verwendet. Alle Teammitglieder haben Erfahung damit, es skaliert gut und arbeitet problemlos mit Hibernate und damit Boot Spring zusammen.
+  
+Boot Spring wird als Framework verwendet. Es ist gut dokumentiert, wird sehr häufig eingesetzt (viele Tutorials etc.) und erleichtert das Erstellen einer REST-Schnittstelle und die Kommunikation mit der Datenbank.
+   
+Als Backend-Programmiersprache wird Java 17 verwendet. Alle Teammitglieder sind vertraut damit und es gibt gute Frameworks dafür.   
+
+
+
+ 
