@@ -279,12 +279,13 @@ den geprüft?
 >
 >Die Beschreibung soll kurzgehalten werden (1 Abschnitt pro Entscheidung)
 
+Als Frontend setzen Flutter ein. Ursprünglich wollten wir Node.js einsetzen, waren dann unsicher, ob wir überhaupt ein zusätzliches Frontend benötigen. Es ist möglich die View direkt mit Spring Boot zu erstellen, was wir für einen ersten Test auch gemacht haben. Da ein Teammitglied sich für Flutter als Frontend eingesetzt hat, und auch entsprechende Erfahrung damit besitzt, haben wir uns schliesslich dafür entschieden. Vorteil dabei ist, dass die Bedienoberfläche ohne grossen zusätzlichen Aufwand gut aussieht.    
 
 Für die Kommunikation zwischen zwischen Frontend und Backend setzen wir auf eine REST Schnittstelle. Sie ermöglicht den flexiblen Einsatz von anderen Frontends, lässt sich gut testen ohne Frontend z.B. über Postman. Dokumentation ist einfach möglich (IntelliJ -> Actions for URL -> show of all endpoints of module)
   
-Für die Datenbank wird PostgreSQL verwendet. Alle Teammitglieder haben Erfahung damit, es skaliert gut und arbeitet problemlos mit Hibernate und damit Boot Spring zusammen.
+Für die Datenbank wird PostgreSQL verwendet. Alle Teammitglieder haben Erfahung damit, es skaliert gut und arbeitet problemlos mit Hibernate und damit Spring Boot zusammen.
   
-Boot Spring wird als Framework verwendet. Es ist gut dokumentiert, wird sehr häufig eingesetzt (viele Tutorials etc.) und erleichtert das Erstellen einer REST-Schnittstelle und die Kommunikation mit der Datenbank.
+Spring Boot wird als Framework verwendet. Es ist gut dokumentiert, wird sehr häufig eingesetzt (viele Tutorials etc.) und erleichtert das Erstellen einer REST-Schnittstelle und die Kommunikation mit der Datenbank.
    
 Als Backend-Programmiersprache wird Java 17 verwendet. Alle Teammitglieder sind vertraut damit und es gibt gute Frameworks dafür.   
 
