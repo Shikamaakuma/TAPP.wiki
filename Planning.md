@@ -1,9 +1,9 @@
 # Technology Stack
 Backend: Java 17 -> Spring Boot
 
-Schnittstelle Frontend Backend: REST (Spring)
+Interface Frontend <-> Backend: REST (Spring)
 
-Frontend: Node.js 
+Frontend: Flutter 
 
 Web Host: Spring
 
