@@ -7,19 +7,11 @@ Auf dem Markt sind schon viele verschieden Apps verfügbar, die das Sporttrainin
 
 TAPP kann zum Beispiel problemlos von einem Trampolinclub benutzt werden oder auch von einer Gruppe Freunde, die jede Woche klettern geht.
 
-# Objectives and functional overview
-TAPP offers a web interface for trainers of a group. There is an overview over all members, an
-overview over all skills, a detailed view for each member and skill, and a training-mode. In the
-member overview, only the most important details of each member are shown, and members can be
-added or removed. On a member's detail view on the other hand, the trainer can see which skills
-this member already learned, is currently learning, and a roadmap as to which skills are planned
-to be looked at in the next few weeks/months. Similarly, the skills have an overview [View Skills](https://github.com/Shikamaakuma/TAPP/wiki/Project-definition#uc03-view-skills) and a detail
-view. In the overview, new skills can be entered, or old ones edited. In a skill's detail view,
-the trainer can see a better description to the skill, which skills would be a good base to
-properly master this one, and possible extensions of this skill. To make a simple example:
-To master the skill "back-flip tucked" on the trampoline, a trainee should first be proficient
-in the skill "tuck jump", and after mastering "back-flip tucked" the trainee could start looking
-at "double back-flip tucked".
+# Ziele and Funktionsübersicht
+TAPP bietet ein Web-Interface für die Trainingspersonen einer Gruppe. Es bietet eine Übersicht über alle Mitglieder, eine Übersicht über alle Techniken (Skills), eine Detail-Ansicht für jedes Mitglied und Technik und ein Trainingsmodus. 
+In der Mitgliederübersicht werden nur die wichtigsten Details jedes Mitgliedes angezeigt und Mitglieder können hinzugefüght und entfernet werden. Geht man auf die Mitglieder-Detailansicht, sieht die Trainingsperson welche Skills das Mitglied schon beherrscht, momentan lernt und welche in den nächsten Wochen/Monaten erlernt werden sollen. In ähnlicher Weise ist gibt es für die Skills eine Übersicht [View Skills](https://github.com/Shikamaakuma/TAPP/wiki/Project-definition#uc03-view-skills) und eine Detail-Ansicht. In der Übersicht können neue Skills hinzugefügt werden oder alte bearbeitet werden. 
+In der Detailansicht, kann der Trainer eine bessere Beschreibung des Skills sehen, welcher Skill als Grundlage für den gerade geöffneten Skill dient und welche auf diesem Skill aufbauenden Skills verfügbar sind. 
+An einem einfachen Beispiel erklärt: Um einen gebückten Rückwärtssalto zu beherrschen, sollte der Trampolinspringer zuerst einen gebückten Sprung beherrschen. Sobald er den gebückten Rückwärtssalto beherrscht, könnte er sich dann dem Training des doppelten gebückten Rückwärtssaltos widmen. 
 
 To give the trainers even more insight, there will be more information in a skill if it is accessed
 from a member. Each member has a proficiency level in each skill, and possibly some comments to some
