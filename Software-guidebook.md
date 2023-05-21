@@ -1,18 +1,11 @@
-# Context
-TAPP is a web-app for trainers of groups or clubs. It enables its users to see the skill level
-of all of the groups members, which skills everyone is currently training on an which they already
-mastered. The goal hereby is to create a simple overview and a platform for trainers to
-successfully and reliably communicate the progress of trainees to their colleagues.
+# Kontext
+TAPP ist eine Web-App für Trainingspersonen von Gruppen oder Clubs. Sie ermöglicht den Nutzern das Fähigkeitsniveau aller Teilnehmenen für einzelne Techniken zu sehen, welche Techniken sie gerade trainieren und welche sie schon perfekt beherrschen. Das Ziel ist es eine einfach zu nutzende Übersicht für Trainingspersonen zu erschaffen, die es ermöglicht den Fortschritt der Turnenden einfach und zuverlässig untereinander zu teilen.
 
-At least in its first version, TAPP will be created as a web-app, meaning that the trainers
-can simply log into it within a browser on any device they choose.
+Die Konzeption als Web-App ermöglicht es den Trainingspersonen sich einfach auf jedem beliebigen Gerät mit Webbrowser und Internetzugang einzuloggen. 
 
-There are already different apps available to assist in sport related training. Most of them
-are focused on self-training, though. Another app is rather pricey, and targets the professional
-environment. TAPP targets hobby and half-professional clubs and groups.
+Auf dem Markt sind schon viele verschieden Apps verfügbar, die das Sporttraining unterstützen sollen. Die meisten von ihnen fokussieren sich jedoch nur auf Selbsttraining. Eine App, die die geforderten Eigenschaften besitzen würde, richtet an eine professionelles Umfeld und könnte von einem Amateurclub kaum finanziert werden. TAPP richtet sich an reine Amateur-/Hobby-Clubs bis zu solchen, die man als halbprofessionell bezeichnen könnte.  
 
-TAPP can be used for example by a Trampoline-Club training, or a group of friends that go out
-to climb together every week.
+TAPP kann zum Beispiel problemlos von einem Trampolinclub benutzt werden oder auch von einer Gruppe Freunde, die jede Woche klettern geht.
 
 # Objectives and functional overview
 TAPP offers a web interface for trainers of a group. There is an overview over all members, an
