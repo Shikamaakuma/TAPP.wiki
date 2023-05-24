@@ -1,3 +1,55 @@
+## Meeting 23.05.2023, 14:00 - 15:30
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai and Recorder: pfeffma1
+### Meeting discussion points
+- Discussion of the draft for the final report with lecturer 
+
+
+## Meeting 22.05.2023, 21:00 - 21:25
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai Recorder: pfeffma1
+### Meeting discussion points
+- delete skills is not possible
+- first and last name of athlete is null if progress is added
+- Upload of picture for athletes, tenant and skills would be nice -> file format PNG, JPG, SVG
+- Short discussion regarding DNS entry for local presentation (URL instead of IP) -> should be possible
+
+
+## Meeting 21.05.2023, 21:00 - 21:25
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, schoekai Recorder: pfeffma1
+### Meeting discussion points
+
+
+
+
+## Meeting 19.05.2023, 18:00 - 19:00
+
+Location: online  
+Attendee: kochma2, wiedloli, schoekai
+### Meeting discussion points
+- what still needs to be done 
+
+
+
+## Meeting 15.05.2023, 21:00 - 21:35
+
+Location: online    
+Attendee: kochma2, pfeffma1, schoekai  Recorder: pfeffma1 
+### Meeting discussion points
+- backend discussions
+
+
+## Meeting 04.05.2023, 21:00 - 21:35
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, schoekai   Recorder: pfeffma1 
+
+ 
+
 ## Meeting 01.05.2023, 21:00 - 21:35
 
 Location: online  
