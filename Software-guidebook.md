@@ -15,7 +15,7 @@ An einem einfachen Beispiel erklärt: Um einen gebückten Rückwärtssalto zu be
 
 Um den Trainern mehr Einblick zu gewähren, sind für jeden Skill, wenn er von der Athletenansicht aufgerufen wird, mehr
 Informationen verfügbar.
-Jedes Mitglied hat für jeden Skill einen erreichten Level (1-5) und allenfalls auch einen Kommentar. Der Level kann
+Jedes Mitglied hat für jeden Skill einen erreichten Level (0-9) und allenfalls auch einen Kommentar. Der Level kann
 mit der Zeit angepasst werden und hilft dem Trainer zu sehen, wo das Mitglied noch Trainingsbedarf hat.
 
 
