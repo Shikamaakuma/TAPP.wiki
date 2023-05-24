@@ -13,21 +13,22 @@ In der Mitgliederübersicht werden nur die wichtigsten Details jedes Mitgliedes 
 In der Detailansicht, kann der Trainer eine bessere Beschreibung des Skills sehen, welcher Skill als Grundlage für den gerade geöffneten Skill dient und welche auf diesem Skill aufbauenden Skills verfügbar sind. 
 An einem einfachen Beispiel erklärt: Um einen gebückten Rückwärtssalto zu beherrschen, sollte der Trampolinspringer zuerst einen gebückten Sprung beherrschen. Sobald er den gebückten Rückwärtssalto beherrscht, könnte er sich dann dem Training des doppelten gebückten Rückwärtssaltos widmen. 
 
-To give the trainers even more insight, there will be more information in a skill if it is accessed
-from a member. Each member has a proficiency level in each skill, and possibly some comments to some
-of them. This level can be changed over time and tells the trainer what could help the trainee
-the most.
+Um den Trainern mehr Einblick zu gewähren, sind für jeden Skill, wenn er von der Athletenansicht aufgerufen wird, mehr
+Informationen verfügbar.
+Jedes Mitglied hat für jeden Skill einen erreichten Level (1-5) und allenfalls auch einen Kommentar. Der Level kann
+mit der Zeit angepasst werden und hilft dem Trainer zu sehen, wo das Mitglied noch Trainingsbedarf hat.
 
-Also see [Training-Session](https://github.com/Shikamaakuma/TAPP/wiki/Project-definition#uc01-run-training-session)  
-The training-mode in TAPP allows a trainer to select a subset of members to create a session. In
-such a session, the detail view of one selected member is shown. With a swipe on a phone, or the
-press of a key/button switches the view to the next member. The trainer can directly access the
-skills from these views, make comments, and set the proficiency level for the respective member.
 
-TAPP is a success, if the trainers gain more over- and insight about their group, and streamlines
-their time spent during training. Financially, TAPP needs to reach many groups and clubs to be
-valuable. This is achieved by making it possible to enter new skills and having a default set of
-skills for several different sports.
+Der Trainings-Mode in TAPP erlaubt es dem Trainer bestimmte Mitglieder für eine Trainingssession (siehe auch [Training-Session](https://github.com/Shikamaakuma/TAPP/wiki/Project-definition#uc01-run-training-session)) auszuwählen. 
+In einer solchen Session wird die Detailansicht eine Teammitglieds gezeigt. Per Tastendruck kann leicht zum nächsten Mitglied
+gewechselt werden. Der Trainer kann hier direkt auf die Skills zugreifen, Kommentare erfassen und den Skilllevel für das
+entsprechende Teammitglied anpassen.
+
+TAPP ist ein Erfolg, falls der Trainer mehr Über- und Einblick über bzw. in die Gruppe erlangt und die Trainingszeit
+optimal gestalten kann. TAPP müsste von vielen Gruppen und Vereinen verwendet werden und entsprechend monetarisiert werden (Abo oder Werbung), damit sich die Entwicklung und Betrieb finanziell lohnen würde. Dies ist momentan nicht geplant. 
+Die App wurde jedoch so aufgebaut, dass neue Skills einfach hinzugefügt werden können, so dass verschiedenste Sportarten
+unterstützt werden können.
+
 
 # Qualitätsattribute
 ## Performanz
