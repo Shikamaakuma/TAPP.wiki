@@ -10,7 +10,7 @@ Responsible: Markus
  Responsible: Oliver
 
 Things we liked/worked very well:  
-- We finished the development objectives we agreed upon
+- We finished the development objectives we agreed upon (a fix bugs still need to be fixed)
 - Automatic deployment works now 
 
 
