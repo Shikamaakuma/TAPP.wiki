@@ -53,14 +53,12 @@ TAPP sollte immer ein Backup auf einem separatem physischen Gerät haben, dass h
 ## Internationalisierung
 TAPP wird zu Beginn nur auf Englisch angeboten. 
 ## Zugänglichkeit
-TAPP muss als WebApp auf Workstations, Laptops, Handys und Tablets dargestellt werden können und über das Internet erreichbar sein. Folgende Browser sollen in betracht gezogen werden:
+TAPP muss als Web-App auf Workstations, Laptops, Handys und Tablets dargestellt werden können und über das Internet erreichbar sein. Folgende Browser sollen in Betracht gezogen werden:
 >- Chrome
 >- Firefox
->- Opera
 >- Edge
->- Safari
 
-# Constraints
+# Bekannte Beschränkungen
 ## Zeit
 Ein Prototyp der Webapp sollte bis 28.05. stehen.
 ## Grösse des Entwicklungsteams
@@ -68,7 +66,8 @@ Es arbeiten zur Zeit 6 Entwickler am Projekt.
 ## Finanzielle Einschränkungen:
 Es wird grundsätzlich mit Opensource/Free/von der ZHAW zur Verfügung gestellten Resourcen gearbeitet. Ansonsten haben wir keine finanziellen Mittel.
 
-# Principles
+# Verwendete Prinzipien
+TODO: Kai
 >Dieses Kapitel beinhaltet eine Liste von Softwareentwickungsprinzipien, die in diesem Projekt
 angewendet werden. Hier sollen die wichtigen Prinzipien nochmals explizit und allen Teilneh-
 mern bewusst gemacht werden. Wenn es bestehende übergreifende Policies gibt, kann man
@@ -89,7 +88,8 @@ tutions principle, Interface segregation principle, Dependency Inversion princip
 >
 >Dieses Kapitel muss in jedem Software-Guidebook mehr oder weniger ausführlich enthalten sein.
 
-# Architecture
+# Architektur
+TODO: Markus
 >Hier soll eine Übersicht ("Big Picture") über die Struktur der Software bzw. des Systems gegeben
 werden. Traditionelle Architekturansätze sprechen von "konzeptioneller Ansicht" oder "logischer 
 Struktur", was oft zu Verwirrungen führt, z.B. ob auch Implementationsdetails wie die verwende-
@@ -142,7 +142,8 @@ antwortet werden:
 ![container](https://user-images.githubusercontent.com/80001705/229345938-71b744f5-4bc3-46cb-97fa-ad0aab00adb4.png)
 
 
-# External Interfaces
+# Externe Schnittstellen
+TODO: Markus
 >Schnittstelle, insbesondere externe, sind oft die risikoreichsten Elemente einer Software. Es ist
 deshalb oft sinnvoll zusammenzufassen, welche Interfaces wie verwendet werden.  
 Folgende Fragen sollte diese Sektion beantworten:
@@ -165,26 +166,8 @@ Folgende Fragen sollte diese Sektion beantworten:
 >Dieses Kapitel muss enthalten sein, sofern externe Schnittstellen konsumiert oder angeboten
 werden.
 
-
-# Code
->Obwohl andere Sektionen die Softwarearchitektur beschreiben, will man manchmal ein paar
-wichtige oder komplexe Implementationsdetails erläutern. Dafür ist diese Sektion gedacht.
-Die Beschreibung der Details soll kurz und knapp gehalten werden. Lieber ein paar Minuten ein-
-setzen um ein vereinfachtes Ablauf oder Sequenzdiagramm zu zeichnen anstelle von aufwändi-
-ge Beschreibungen.
-Beispiele:
->- Kurzbeschreibung eines in House Framework
->- Data-Binding Ansatz
->- Wichtige Elemente des Domänen-Models
->- Konfigurationsmechanismus
->- Exception-Handling und Logging-Ansatz
->- etc.
->
->Dies ist ein optionales Kapitel, das nur verwendet wird, wenn notwendig. Bei komplexeren Sys-
-teme jedoch sehr häufig der Fall.
-
-
 # Data
+TODO: Kai
 >In den bisherigen Sektionen war der Fokus nicht primär auf die Daten gerichtet, obwohl diese in
 modernen Systemen eine essenzielle Rolle spielen. Ziel dieser Sektion ist die Informationen zu
 dokumentieren, die aus Datenperspektive wichtig sind.
@@ -199,7 +182,8 @@ wenn es dem Leser hilft.
 >Dies ist ein optionales Kapitel, das nur verwendet wird, wenn notwendig. Bei Daten-getriebenen
 Systemen jedoch sehr häufig der Fall.
 
-# Infrastructure Architecture
+# Infrastrukturarchitektur
+TODO: Matthias
 >Während der grösste Teil des Guidebooks sich mit der Software selber beschäftigt, wird hier die
 physikalische/virtuelle Infrastruktur, in welche die Software installiert und betrieben wird be-
 schrieben.
@@ -216,7 +200,8 @@ Folgende Fragen sollten hier behandelt werden:
 Hardware/Softwarekomponenten beschreibt und aufzeigt wie diese zusammenhängen.
 Dieses Kapitel sollte in jedem Software-Guidebook enthalten sein.
 
-# Deployment
+# Installation
+TODO: Matthias
 >In diesem Teil wird das Mapping zwischen Software (e.g. Containern aus Software-Architektur
 Sektion) und der Infrastruktur beschrieben.
 Folgende Fragen soll hier beantwortet werden:
@@ -236,6 +221,7 @@ on und Upgrade des Systems ermöglichen.
 Die Installations/Deployment-Sektion sollte in jedem Fall im Guidebook enthalten sein.
 
 # Operation und Support
+TODO: Matthias
 >Nahezu alle Systeme müssen betrieben und gewartet werden. Deshalb sollte auch eine dedizier-
 te Sektion dazu im Guidebook enthalten sein die explizit beschreibt, wie die Systeme überwacht,
 betrieben und administriert werden müssen.
