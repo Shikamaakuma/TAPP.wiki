@@ -1,7 +1,23 @@
+## Meeting 25.05.2023, 18:00 - 19:00
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, schoekai  Recorder: pfeffma1  
+### Meeting discussion points
+- Sunday evening deadline final report
+- wiedloli: merge changes for the final draft 
+Software guidebook
+- schoekai: chapter tests
+- kochma2: installation
+- all chapters have been assigned and the responible persons noted in the text
+
+Next meeting for final report with kochma2, wieloli and pfeffma1: Saturday, 11:00 
+
+
+
 ## Meeting 23.05.2023, 14:00 - 15:30
 
 Location: online  
-Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai and Recorder: pfeffma1
+Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai  Recorder: pfeffma1
 ### Meeting discussion points
 - Discussion of the draft for the final report with lecturer 
 
@@ -9,7 +25,7 @@ Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai and Recorder: pfeffma1
 ## Meeting 22.05.2023, 21:00 - 21:25
 
 Location: online  
-Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai Recorder: pfeffma1
+Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai  Recorder: pfeffma1
 ### Meeting discussion points
 - delete skills is not possible
 - first and last name of athlete is null if progress is added
@@ -20,7 +36,7 @@ Attendee: kochma2, pfeffma1, wiedloli, villidom, schoekai Recorder: pfeffma1
 ## Meeting 21.05.2023, 21:00 - 21:25
 
 Location: online  
-Attendee: kochma2, pfeffma1, wiedloli, schoekai Recorder: pfeffma1
+Attendee: kochma2, pfeffma1, wiedloli, schoekai  Recorder: pfeffma1
 ### Meeting discussion points
 
 
