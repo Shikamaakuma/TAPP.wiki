@@ -67,26 +67,13 @@ Es arbeiten zur Zeit 6 Entwickler am Projekt.
 Es wird grundsätzlich mit Opensource/Free/von der ZHAW zur Verfügung gestellten Resourcen gearbeitet. Ansonsten haben wir keine finanziellen Mittel.
 
 # Verwendete Prinzipien
-TODO: Kai
->Dieses Kapitel beinhaltet eine Liste von Softwareentwickungsprinzipien, die in diesem Projekt
-angewendet werden. Hier sollen die wichtigen Prinzipien nochmals explizit und allen Teilneh-
-mern bewusst gemacht werden. Wenn es bestehende übergreifende Policies gibt, kann man
-darauf verweisen.  
->
->Typische Beispiele für SWE-Prinzipien sind:
->- Verwendung von SOLID (Single responsiblity principle, Open/Closed principle, Liskov substi-
-tutions principle, Interface segregation principle, Dependency Inversion principle)
->- DRY (don't repeat yourself)
->- Hohe Kohäsion und minimale Koppelung
->- Verwendung von Schichtmodellen
->- Keine Business Logik im Views
->- kein Datenbankzugriff aus Views, Verwendung von ORM
->- Hollywood-Prinzip (don't call us, we call you)
->- Alle Komponenten sind stateless,
->- Ansatz für Fehlerbehandlung,
->- etc.
->
->Dieses Kapitel muss in jedem Software-Guidebook mehr oder weniger ausführlich enthalten sein.
+Folgende Prinzipien werden in unserer App verwendet:
+* Single responsibility principle
+* Code wiederholungen vermeiden (DRY principle)
+* Hohe Kohäsion minimale Kopplung
+* Keine business Logik in view
+* kein Datenbankzugriff aus Views, ORM wird über jakarta.persistence gehandhabt.
+* Ein Schichtmodell, dass aus Model, Repository(von Model zu DB), Controller(Von Repository zu View) und Views besteht
 
 # Architektur
 TODO: Markus
