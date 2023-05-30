@@ -64,16 +64,16 @@ Ein Prototyp der Webapp sollte bis 28.05. stehen.
 ## Grösse des Entwicklungsteams
 Es arbeiten zur Zeit 6 Entwickler am Projekt.
 ## Finanzielle Einschränkungen:
-Es wird grundsätzlich mit Opensource/Free/von der ZHAW zur Verfügung gestellten Resourcen gearbeitet. Ansonsten haben wir keine finanziellen Mittel.
+Es wird grundsätzlich mit Opensource/Free/von der ZHAW zur Verfügung gestellten Resourcen gearbeitet. Ansonsten brigen wir keine eigenen finanziellen Mittel ein.
 
 # Verwendete Prinzipien
 Folgende Prinzipien werden in unserer App verwendet:
 * Single responsibility principle
-* Code wiederholungen vermeiden (DRY principle)
-* Hohe Kohäsion minimale Kopplung
-* Keine business Logik in view
-* kein Datenbankzugriff aus Views, ORM wird über jakarta.persistence gehandhabt.
-* Ein Schichtmodell, dass aus Model, Repository(von Model zu DB), Controller(Von Repository zu View) und Views besteht
+* Code-Wiederholungen vermeiden (DRY principle)
+* Hohe Kohäsion, minimale Kopplung
+* Keine Businesslogik in den Views
+* Kein Datenbankzugriff aus Views, Object-Relational Mapping wird über Jakarta Persistence API (JPA)/Hibernate gehandhabt.
+* Ein Schichtmodell, das aus Model, Repository (von Model zu DB), Controller (von Repository zu View) und Views besteht
 
 # Architektur
 TODO: Markus
