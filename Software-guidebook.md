@@ -173,6 +173,30 @@ Folgende Fragen sollte diese Sektion beantworten:
 >Dieses Kapitel muss enthalten sein, sofern externe Schnittstellen konsumiert oder angeboten
 werden.
 
+Zur Kommunkation zwischen Backend und Frontend wird eine REST-Schnittstelle bereitgestellt.  
+Dies ermöglich es, das Frontend beliebig zu wählen, ohne dass Anpassungen am Backend notwendig wären.   
+Einzige Voraussetzung ist dabei natürlich, dass das Frontend auch über eine REST-Schnittstelle kommunizieren kann.   
+Die Kommunikation erfolgt synchron.  
+Die Daten werden als JSON Objekte ausgetauscht. Auch Bilder können so übertragen werden.
+  
+Der Aufbau der URL folgt dem Prinzip: [https://{Server-IP}/api/v{versionsnummer}/konkrete_anfrage](https://%7bServer-IP%7d/api/v%7bversionsnummer%7d/konkrete_anfrage)  
+Bei den meisten Anfragen muss die zugehörige tenant ID (Club ID) mitgeschickt werden, also z.B.   
+POST   [https://{Server-IP}/api/v1/{tenant_id}/add_athlete](https://%7bServer-IP%7d/api/v1/%7btenant_id%7d/add_athlete) für das Hinzufügen eines neuen Athleten.  
+Dies darum, da nach dem Implementieren einer Benutzerverwaltung den Nutzern der App nur der Zugriff auf die eigenen Athleten erlaubt sein soll.   
+Würde die Eigentschaften des eben hinzugefügte Athlet geändert werden, so wäre der Befehl:
+POST https://{Server-IP}/api/v1/{tenantID}/athletes/{athleteID}
+Die http-Methoden werden dabei wie folgt eingesetzt:
+GET: Für datenabrufende Anfragen
+POST: Für Anfragen, die Modelle neu hinzufügen oder bestehende Modelle modifizieren
+DELETE: Für Anfragen, die Daten (Modelle) löschen
+Bei einer Weiterentwicklung wäre es konsequenter UPDATE für das modifizieren von Modellen zu verwenden. Ausserdem müssten die Pfade konsequenter umgesetzt werden. Zum momentanen Zeitpunkt wird bei einigen Abfragen /{tenantID}/athlete/{athleteID} eingesetzt bei anderen jedoch 
+/{tenantID}/athletes/{athleteID}. Der Grundgedanke athlete einzusetzen, wenn es nur einen Athleten betrifft und athletes, falls mehrere betroffen sind/sein können, wurde nicht konsequent umgesetzt, darum wäre es besser auf nur eine Form zu setzen. Dies würde die Benutzung  der API intuitiver gestalten. Zusätzlich würde es Sinn machen, die Modellnamen konsequent zu verwenden, also z.B. immer [https://{Server-IP}/api/v1/{tenantID}/athlete/](https://%7bServer-IP%7d/api/v1/%7btenantID%7d/athlete/)...., für Abfragen, die das Modell Athlete betreffen.  
+
+Änderungen am Interface müssen mit den Frontend-Entwicklern abgesprochen werden. Bei einem produktiven Betrieb mit externen Frontendbetreibern könnten Änderungen der Abfrage-URL parallel mittels neuen Versionsnummern erfolgen. Ein API-Nutzer müsste so nicht sofort umstellen, sondern hätte Zeit Anpassungen am Frontend vorzunehmen.
+
+REST-Zugriffe erfolgen momentan unauthentifiziert.
+
+
 # Data
 TODO: Kai
 >In den bisherigen Sektionen war der Fokus nicht primär auf die Daten gerichtet, obwohl diese in
