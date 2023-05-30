@@ -188,18 +188,22 @@ Bei den meisten Anfragen muss die zugehörige tenant ID (Club ID) mitgeschickt w
 für das Hinzufügen eines neuen Athleten.  
 Dies darum, da nach dem Implementieren einer Benutzerverwaltung den Nutzern der App nur der Zugriff auf die eigenen Athleten erlaubt sein soll.   
 Würde die Eigentschaften des eben hinzugefügte Athlet geändert werden, so wäre der Befehl:
-POST https://{Server-IP}/api/v1/{tenantID}/athletes/{athleteID}
-Die http-Methoden werden dabei wie folgt eingesetzt:
+
+> POST https://{Server-IP}/api/v1/{tenantID}/athletes/{athleteID}
+
+Die http-Methoden werden dabei wie folgt eingesetzt:  
 
 * GET: Für datenabrufende Anfragen  
 * POST: Für Anfragen, die Modelle neu hinzufügen oder bestehende Modelle modifizieren
 * DELETE: Für Anfragen, die Daten (Modelle) löschen 
  
 Bei einer Weiterentwicklung wäre es konsequenter UPDATE für das modifizieren von Modellen zu verwenden. Ausserdem müssten die Pfade konsequenter umgesetzt werden. Zum momentanen Zeitpunkt wird bei einigen Abfragen /{tenantID}/athlete/{athleteID} eingesetzt bei anderen jedoch 
-/{tenantID}/athletes/{athleteID}. Der Grundgedanke athlete einzusetzen, wenn es nur einen Athleten betrifft und athletes, falls mehrere betroffen sind/sein können, wurde nicht konsequent umgesetzt, darum wäre es besser auf nur eine Form zu setzen. Dies würde die Benutzung  der API intuitiver gestalten. Zusätzlich würde es Sinn machen, die Modellnamen konsequent zu verwenden, also z.B. immer > [https://{Server-IP}/api/v1/{tenantID}/athlete/](https://%7bServer-IP%7d/api/v1/%7btenantID%7d/athlete/).... ,
+/{tenantID}/athletes/{athleteID}. Der Grundgedanke athlete einzusetzen, wenn es nur einen Athleten betrifft und athletes, falls mehrere betroffen sind/sein können, wurde nicht konsequent umgesetzt, darum wäre es besser auf nur eine Form zu setzen. Dies würde die Benutzung  der API intuitiver gestalten. Zusätzlich wäre es sinnvoll, die Modellnamen konsequent zu verwenden, also z.B. immer 
+> [https://{Server-IP}/api/v1/{tenantID}/athlete/](https://%7bServer-IP%7d/api/v1/%7btenantID%7d/athlete/)....   
+
 für Abfragen, die das Modell Athlete betreffen.  
 
-Änderungen am Interface müssen mit den Frontend-Entwicklern abgesprochen werden. Bei einem produktiven Betrieb mit externen Frontendbetreibern könnten Änderungen der Abfrage-URL parallel mittels neuen Versionsnummern erfolgen. Ein API-Nutzer müsste so nicht sofort umstellen, sondern hätte Zeit Anpassungen am Frontend vorzunehmen.
+Änderungen am Interface müssen mit den Frontend-Entwicklern abgesprochen werden. Bei einem produktiven Betrieb mit externen Frontendbetreibern könnten Änderungen der Abfrage-URL parallel mittels neuen Versionsnummern erfolgen. Ein API-Nutzer müsste so nicht sofort umstellen, sondern hätte Zeit allfällige Anpassungen am Frontend vorzunehmen.
 
 REST-Zugriffe erfolgen momentan unauthentifiziert.
 
