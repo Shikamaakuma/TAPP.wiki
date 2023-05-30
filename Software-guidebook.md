@@ -180,10 +180,10 @@ Die Kommunikation erfolgt synchron.
 Die Daten werden als JSON Objekte ausgetauscht. Auch Bilder können so übertragen werden.
   
 Der Aufbau der URL folgt dem Prinzip:   
-> [https://{Server-IP}/api/v{versionsnummer}/konkrete_anfrage](https://%7bServer-IP%7d/api/v%7bversionsnummer%7d/konkrete_anfrage)  
+> https://{Server-IP}/api/v{versionsnummer}/konkrete_anfrage  
   
 Bei den meisten Anfragen muss die zugehörige tenant ID (Club ID) mitgeschickt werden, also z.B.   
-> POST   [https://{Server-IP}/api/v1/{tenant_id}/add_athlete](https://%7bServer-IP%7d/api/v1/%7btenant_id%7d/add_athlete)
+> POST   https://{Server-IP}/api/v1/{tenant_id}/add_athlete
  
 für das Hinzufügen eines neuen Athleten.  
 Dies darum, da nach dem Implementieren einer Benutzerverwaltung den Nutzern der App nur der Zugriff auf die eigenen Athleten erlaubt sein soll.   
