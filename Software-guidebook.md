@@ -114,6 +114,8 @@ menfassung für jeden Container/Componenten ergänzt werden.
 >In diesem Kapitel soll die Architektur so zusammengefasst werden, dass folgende Fragen be-
 antwortet werden:
 >- Wie sieht die Übersicht (10km Vogelperspektive) aus?
+
+
 >- Ist die Struktur klar?
 >- Zeigt sie die wesentlichen Container und Technologien?
 >- Zeigt sie die wesentlichen Komponenten und deren Interaktion?
@@ -123,10 +125,15 @@ antwortet werden:
 
 
 ## System
-![systemcontext](https://user-images.githubusercontent.com/80001705/229345805-a12a6a4e-5861-46d5-aa13-6a1b3f68d0eb.png)
+![structurizr-1-Diagram1](https://github.com/Shikamaakuma/TAPP/assets/80001705/71c63d93-c50d-4d22-bb0f-f36830e7da64)
 
 ## Container
-![container](https://user-images.githubusercontent.com/80001705/229345938-71b744f5-4bc3-46cb-97fa-ad0aab00adb4.png)
+![structurizr-1-Containers_All(1)](https://github.com/Shikamaakuma/TAPP/assets/80001705/4c4283e1-5580-4e80-857c-b6bd90659704)
+
+## Component
+
+### Frontend
+![structurizr-1-Components(1)](https://github.com/Shikamaakuma/TAPP/assets/80001705/6409d577-15b1-4ffd-b3e3-1a50effb8e86)
 
 
 # Externe Schnittstellen
