@@ -199,7 +199,7 @@ Die http-Methoden werden dabei wie folgt eingesetzt:
  
 Bei einer Weiterentwicklung wäre es konsequenter UPDATE für das modifizieren von Modellen zu verwenden. Ausserdem müssten die Pfade konsequenter umgesetzt werden. Zum momentanen Zeitpunkt wird bei einigen Abfragen /{tenantID}/athlete/{athleteID} eingesetzt bei anderen jedoch 
 /{tenantID}/athletes/{athleteID}. Der Grundgedanke athlete einzusetzen, wenn es nur einen Athleten betrifft und athletes, falls mehrere betroffen sind/sein können, wurde nicht konsequent umgesetzt, darum wäre es besser auf nur eine Form zu setzen. Dies würde die Benutzung  der API intuitiver gestalten. Zusätzlich wäre es sinnvoll, die Modellnamen konsequent zu verwenden, also z.B. immer 
-> [https://{Server-IP}/api/v1/{tenantID}/athlete/](https://%7bServer-IP%7d/api/v1/%7btenantID%7d/athlete/)....   
+> https://{Server-IP}/api/v1/{tenantID}/**athlete**/....   
 
 für Abfragen, die das Modell Athlete betreffen.  
 
