@@ -126,14 +126,27 @@ antwortet werden:
 
 ## System
 ![structurizr-1-Diagram1](https://github.com/Shikamaakuma/TAPP/assets/80001705/71c63d93-c50d-4d22-bb0f-f36830e7da64)
+> **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Phasen.
+
+
 
 ## Container
 ![structurizr-1-Containers_All(1)](https://github.com/Shikamaakuma/TAPP/assets/80001705/4c4283e1-5580-4e80-857c-b6bd90659704)
+> **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Phasen.
+
+Die Applikation besteht aus drei Hauptkomponenten, dem Frontend, dem Backend und der Datenbank.  
+
+Das __Frontend__ ist in Flutter entwickelt.
+
+ 
 
 ## Component
 
 ### Frontend
 ![structurizr-1-Components(1)](https://github.com/Shikamaakuma/TAPP/assets/80001705/6409d577-15b1-4ffd-b3e3-1a50effb8e86)
+> **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Phasen.
+
+
 
 
 # Externe Schnittstellen
