@@ -213,10 +213,13 @@ REST-Zugriffe erfolgen momentan unauthentifiziert.
 
 # Data
 Das DatenModel ist relativ simpel:
+![DB_Diagramm drawio](https://github.com/Shikamaakuma/TAPP/assets/43117363/bcf4eeef-2a66-4cf2-b9a5-555313812dfd)
+
 
 Gespeichert werden die Daten auf unserem Server an der ZHAW.
 Da wir zur Zeit nur mit test-daten arbeiten, haben wir Data-Ownership noch nicht definiert.
 Auch Archivierung und Backup strategie gibt es noch keine.
+
 # Infrastrukturarchitektur
 TODO: Matthias
 >Während der grösste Teil des Guidebooks sich mit der Software selber beschäftigt, wird hier die
