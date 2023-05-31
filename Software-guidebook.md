@@ -166,12 +166,12 @@ Mögliche Ansätze für eine Backuplösung auf dem Server wäre das Verwenden vo
 Mit LVM gäbe es auch die Möglichkeit Datenreplizierung mittels verschiedenen RAID-Leveln zu verwirklichen, um keine Datenverluste bei Defekten von Festplatten sicherzustellen.
 Für den Fall, dass der gesamte Server nicht mehr funktioniert, hätte an eine Backuplösung wie zum Beispiel mittels Tivoli Storage Manager (TSM) verwirklicht werden können. Damit liessen sich periodisch gesamte Server sichern und wiederherstellen.
 
-Auf Seite des Projektteams sind Matthias Koch und Oliver Wiedler verantwortlich. Für Änderungen an der (virtuellen) Hardware müsste Gerald Perellano kontaktiert werden.
+Auf Seite des Projektteams sind Matthias Koch und Oliver Wiedler für den Server verantwortlich. Für Änderungen an der (virtuellen) Hardware müsste Gerald Perellano kontaktiert werden.
 
 Um den Server nach aussen möglichst abzusichern, sind lediglich die Ports 22 (SSH), 8080 (Applikation Tapp) und 9000 (Jenkins) offen.
 
 Die Applikation läuft mit einem eigenen User, so dass dieser lediglich auf die für die Applikation vorgesehenen Dateien zugreifen kann.
-Das starten und stoppen der Java-Applikation *Tapp* verläuft mittels systemd.
+Das Starten und Stoppen der Java-Applikation *Tapp* verläuft mittels systemd.
 
 # Installation
 Die Java-Applikation läuft mittels Spring Boot und somit wird zum Start der Applikation ein Tomcat-Server gestartet.
@@ -180,7 +180,7 @@ Die dazugehörige Datenbank wird im Umfang dieses Projektes auf demselben Server
 Die genauen Installations- und Konfigurationsdetails können der [Installationsanleitung](https://github.com/Shikamaakuma/TAPP/blob/main/doc/installation-guide.md) entnommen werden.
 
 Das Deployment funktioniert automatisiert. GitHub-Actions wird hauptsächlich für die Durchführung der automatisierten Tests verwendet.
-Dank eines Push-Triggers wird dann automatisch auf dem Server mittels Jenkins ein Gradle Build durchgeführt und auf dem Server deployed.
+Dank eines Push-Triggers wird dann automatisch auf dem Server mittels Jenkins ein Gradle Build durchgeführt und auf dem Server deployed. Im Umfang dieses Projektes wird der Dev-Branch als Trigger angezogen, dies würde natürlich bei Weiterführung des Projektes auf den Main-Branch geändert werden, um lediglich diese Änderungen zu deployen.
 
 Durch das, dass alle zuvor generierten Versionen von *TAPP* auf dem Server kopiert und abgespeichert werden, kann bei einem Fehlerhaften Release mit nur wenig Aufwand eine vorherige Version aufgeschaltet werden.
 
