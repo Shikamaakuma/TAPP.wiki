@@ -177,7 +177,7 @@ Das Starten und Stoppen der Java-Applikation *Tapp* verläuft mittels systemd.
 Die Java-Applikation läuft mittels Spring Boot und somit wird zum Start der Applikation ein Tomcat-Server gestartet.
 Die dazugehörige Datenbank wird im Umfang dieses Projektes auf demselben Server installiert.
 
-Die genauen Installations- und Konfigurationsdetails können der [Installationsanleitung](https://github.com/Shikamaakuma/TAPP/blob/main/doc/installation-guide.md) entnommen werden.
+Die genauen Installations- und Konfigurationsdetails können der [Installationsanleitung](https://github.com/Shikamaakuma/TAPP/blob/documentation/doc/installation-guide.md) entnommen werden.
 
 Das Deployment funktioniert automatisiert. GitHub-Actions wird hauptsächlich für die Durchführung der automatisierten Tests verwendet.
 Dank eines Push-Triggers wird dann automatisch auf dem Server mittels Jenkins ein Gradle Build durchgeführt und auf dem Server deployed. Im Umfang dieses Projektes wird der Dev-Branch als Trigger angezogen, dies würde natürlich bei Weiterführung des Projektes auf den Main-Branch geändert werden, um lediglich diese Änderungen zu deployen.
