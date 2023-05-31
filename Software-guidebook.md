@@ -153,22 +153,25 @@ Da wir zur Zeit nur mit Testdaten arbeiten, haben wir Data Ownership noch nicht 
 Auch Archivierungs- und Backup-Strategie gibt es noch keine.
 
 # Infrastrukturarchitektur
-TODO: Matthias
->Während der grösste Teil des Guidebooks sich mit der Software selber beschäftigt, wird hier die
-physikalische/virtuelle Infrastruktur, in welche die Software installiert und betrieben wird be-
-schrieben.
-Folgende Fragen sollten hier behandelt werden:
->- Ist eine klare Infrastruktur Architektur vorhanden?
->- Welche Hardware (virtuell oder physikalisch) wird dazu verwendet?
->- Ist Redundanz, Failover und Disaster-Recovery vorgesehen?
->- Ist die Skalierung der Infrastruktur bekannt?
->- Wer ist zuständig für Support und Unterhalt der Infrastruktur?
->- Wer ist verantwortlich für die Ressourcen (Ownership)?
->- etc.
->
->Sehr oft enthält dieses Kapitel ein Infrastruktur/Netzwerk-Diagramm, welches die verschiedenen
-Hardware/Softwarekomponenten beschreibt und aufzeigt wie diese zusammenhängen.
-Dieses Kapitel sollte in jedem Software-Guidebook enthalten sein.
+Für die Infrastruktur wurde ein virtueller Server mit Ubuntu 22.04 verwendet. Dieser wird bei der ZHAW mittels *OpenStack* gehostet.
+
+Die virtuelle Maschine besteht aus folgenden Hardware-Komponenten:
+ - 2 virtuelle Prozessoren
+ - 1 virtuelle Disk mit 160GB
+ - 4GB Arbeitsspeicher
+
+Im Umfang dieses Projektes wurde auf eine Umsetzung von Backuplösungen des Servers verzichtet, da es den Rahmen gesprengt hätte.
+
+Mögliche Ansätze für eine Backuplösung auf dem Server wäre das Verwenden von LVM. Hiermit gäbe es möglich, für die Applikation einen eigenen "Diskpool" zu erstellen und davon regelmässig Snapshots generieren.
+Mit LVM gäbe es auch die Möglichkeit Datenreplizierung mittels verschiedenen RAID-Leveln zu verwirklichen, um keine Datenverluste bei Defekten von Festplatten sicherzustellen.
+Für den Fall, dass der gesamte Server nicht mehr funktioniert, hätte an eine Backuplösung wie zum Beispiel mittels Tivoli Storage Manager (TSM) verwirklicht werden können. Damit liessen sich periodisch gesamte Server sichern und wiederherstellen.
+
+Auf Seite des Projektteams sind Matthias Koch und Oliver Wiedler verantwortlich. Für Änderungen an der (virtuellen) Hardware müsste Gerald Perellano kontaktiert werden.
+
+Um den Server nach aussen möglichst abzusichern, sind lediglich die Ports 22 (SSH), 8080 (Applikation Tapp) und 9000 (Jenkins) offen.
+
+Die Applikation läuft mit einem eigenen User, so dass dieser lediglich auf die für die Applikation vorgesehenen Dateien zugreifen kann.
+Das starten und stoppen der Java-Applikation *Tapp* verläuft mittels systemd.
 
 # Installation
 TODO: Matthias
