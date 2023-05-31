@@ -76,53 +76,6 @@ Folgende Prinzipien werden in unserer App verwendet:
 * Ein Schichtmodell, das aus Model, Repository (von Model zu DB), Controller (von Repository zu View) und Views besteht
 
 # Architektur
-TODO: Markus
->Hier soll eine Übersicht ("Big Picture") über die Struktur der Software bzw. des Systems gegeben
-werden. Traditionelle Architekturansätze sprechen von "konzeptioneller Ansicht" oder "logischer 
-Struktur", was oft zu Verwirrungen führt, z.B. ob auch Implementationsdetails wie die verwende-
-ten Technologien enthalten sein sollen oder nicht.
-Für eine sinnvolle Gliederung in verschiedene Ebenen empfehlen wir den C4 Ansatz:
->- Context/System-Diagramm  
-Ein Übersichtsdiagramm, welches das System und seine Abhängigkeiten und Aktoren zeigt.
->- Container-Diagramm  
-Zeigt eine Übersicht der verwendeten Technologien. Ein Container repräsentiert eine Lauf-
-zeitumgebung (z.B. Java App-Server, .NET, Ruby-Prozess, ...) in dem ein Teil ihres Pro-
-grammes läuft oder einen Datenspeicher (Datenbank, Filesystem, ...). Für die Kommunikation
-zwischen Containern wird normalerweise ein definiertes API verwendet (z.B. REST, RMI,
-JDBC, Messaging-Service, ...)
->- Component-Diagramm  
-Für jeden Container kann ein Komponenten-Diagramm gezeichnet werden, in welchem die
-Schlüsselkomponenten und ihre Beziehung untereinander dargestellt sind. Componenten de-
-finieren logische Kombination von Klassen, die zusammen eine bestimmte logische Funktio-
-nalität anbieten (z.B. Logging, Security, ...). Die Schnittstelle zwischen Componenten ist typi-
-scherweise ein Interface (Interface-Klasse).
->- Class-Diagramm (Klassendiagramm) - optional  
-Dies ist die tiefste Ebene, in welcher das Zusammenspiel von Klassen innerhalb einer Com-
-ponente visualisiert wird. Dies ist eine optionale Ebene, die nur verwendet wird um ganz spe-
-zifische Spezialitäten zu dokumentieren.  
->
->Die ausführliche Idee und Beschreibung finden sie im Referenzbuch "Software-Architecture for
-Developers" [Simon Brown, Leanpub, 2015], Kapitel "C4: context, containers, components and
-classes".  
-Dieser Ansatz stellt sicher, dass jeweils nur Elemente auf der konzeptionell gleichen Ebene mit-
-einander interagieren, sowie eine klare Trennung der Verantwortlichkeit und die Verwendung
-definierte Schnittstellen sichergestellt werden. Zudem kann man zwischen den verschiedenen
-Ebenen wechseln, um entweder mehr Details oder eine bessere Übersicht zu erhalten.
-Die Diagramme sollten durch eine kurze Erläuterung des gezeigten und einer kurzen Zusam-
-menfassung für jeden Container/Componenten ergänzt werden.
->
->In diesem Kapitel soll die Architektur so zusammengefasst werden, dass folgende Fragen be-
-antwortet werden:
->- Wie sieht die Übersicht (10km Vogelperspektive) aus?
-
-
->- Ist die Struktur klar?
->- Zeigt sie die wesentlichen Container und Technologien?
->- Zeigt sie die wesentlichen Komponenten und deren Interaktion?
->- Was sind die Schlüsselschnittstellen (API)? Nach aussen und zwischen den Komponenten.
->
->Dieses Kapitel muss in jedem Software-Guidebook enthalten sein.
-
 
 ## System
 ![structurizr-1-Diagram1(2)](https://github.com/Shikamaakuma/TAPP/assets/80001705/6e6a1913-aabe-4d7f-a50f-c35c3db99bbb)
@@ -143,12 +96,12 @@ Die Applikation besteht aus drei Hauptkomponenten, dem Frontend, dem Backend und
 ![structurizr-1-Components(2)](https://github.com/Shikamaakuma/TAPP/assets/80001705/01fe269d-e772-44ef-bd12-be051aaf6995)
 > **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Entwicklungsphasen.
 
-Das Frontend ist gemäss den Standarts von Flutter aufgebaut. Die Komponenten der UI sind die Views, welche das Ausehen der UI beschreiben. Jede View hat einen Controller und eine View hört auf Änderungen der Daten in diesem. Ein Controller lädt die benötigten Daten aus einem Service und hört auf Änderungen in diesem. Müssen diese Daten durch eine Aktion geändert werden, geschieht dies über ein Feature. Dieses lädt oder sendet die Daten durch einen API Provider an das Backend, speichert sie mit einem LocalStorageProvider lokal und ändert die Daten im Service.
+Das Frontend ist gemäss den Standards von Flutter aufgebaut. Die Komponenten der UI sind die Views, welche das Ausehen der UI beschreiben. Jede View hat einen Controller und eine View hört auf Änderungen der Daten in diesem. Ein Controller lädt die benötigten Daten aus einem Service und hört auf Änderungen in diesem. Müssen diese Daten durch eine Aktion geändert werden, geschieht dies über ein Feature. Dieses lädt oder sendet die Daten durch einen API Provider an das Backend, speichert sie mit einem LocalStorageProvider lokal und ändert die Daten im Service.
 
 ### Backend
 ![structurizr-1-Api](https://github.com/Shikamaakuma/TAPP/assets/80001705/ae610b85-37da-42cc-9f0e-b6b52904e5dc)
 
-Das Backend ist gemäss den Standards von SpringBoot aufgebaut. Das Schema der Datenbank wird durch die Models mittels Jakarta Persistence API (JPA) definiert und durch Hibernate automatisch in der PostgreSQL-Datenbank erstellt. Repositories stellen ein Interface für die Datenbankabfrage mittels JPA bereit. Jedes Model besitzt einen Controller, in dem die REST-Endpoints definiert sind.
+Das Backend ist gemäss den Standards von Spring Boot aufgebaut. Das Schema der Datenbank wird durch die Models mittels Jakarta Persistence API (JPA) definiert und durch Hibernate automatisch in der PostgreSQL-Datenbank erstellt. Repositories stellen ein Interface für die Datenbankabfrage mittels JPA bereit. Jedes Model besitzt einen Controller, in dem die REST-Endpoints mittels Spring Boot Framework definiert sind.
 
 
 # Externe Schnittstellen
@@ -187,7 +140,7 @@ für Abfragen, die das Model Athlete betreffen.
 
 Änderungen am Interface müssen mit den Frontend-Entwicklern abgesprochen werden. Bei einem produktiven Betrieb mit externen Frontendbetreibern könnten Änderungen der Abfrage-URL parallel mittels neuen Versionsnummern erfolgen. Ein API-Nutzer müsste so nicht sofort umstellen, sondern hätte Zeit allfällige Anpassungen am Frontend vorzunehmen. Der Betrieb der REST-Schnittstelle erfolgt nach dem Best-Effort-Prinzip und hat kein SLA.
 
-REST-Zugriffe erfolgen momentan unauthentifiziert. Eine Benutzerauthentifzierung, mit der die API-Zugriffe beschränkt werden könnten,rest wäre für einen nächsten Entwicklungsschritt geplant.
+REST-Zugriffe erfolgen momentan unauthentifiziert. Eine Benutzerauthentifzierung, mit der die API-Zugriffe beschränkt werden könnten, ist für einen nächsten Entwicklungsschritt geplant.
 
 
 # Data
