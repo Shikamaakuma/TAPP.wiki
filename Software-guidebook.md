@@ -174,24 +174,19 @@ Die Applikation läuft mit einem eigenen User, so dass dieser lediglich auf die 
 Das starten und stoppen der Java-Applikation *Tapp* verläuft mittels systemd.
 
 # Installation
-TODO: Matthias
->In diesem Teil wird das Mapping zwischen Software (e.g. Containern aus Software-Architektur
-Sektion) und der Infrastruktur beschrieben.
-Folgende Fragen soll hier beantwortet werden:
->- Wie und wo wird die Software installiert und konfiguriert?
->- Was ist die Deployment / Rollback Strategie?
->- Ist das Deployment automatisiert?
->- Sind die Anleitungen für die Installation vorhanden und aktuell?
->- Welche Optionen müssen konfiguriert werden und was ist deren Bedeutung?
->
->Varianten:
->- Tabelle welche das Mapping zwischen Software-Container und Infrastruktur zeigt
->- Deployment-Diagramm (modifiziertes Diagramm aus der Infrastruktur-Architektur, das 
-aufzeigt, wo welche Komponente installiert wird)
->
->Hier sollte alle Information oder Referenzen vorhanden sein die dem Operations-Team Installati-
-on und Upgrade des Systems ermöglichen.
-Die Installations/Deployment-Sektion sollte in jedem Fall im Guidebook enthalten sein.
+Die Java-Applikation läuft mittels Spring Boot und somit wird zum Start der Applikation ein Tomcat-Server gestartet.
+Die dazugehörige Datenbank wird im Umfang dieses Projektes auf demselben Server installiert.
+
+Die genauen Installations- und Konfigurationsdetails können der [Installationsanleitung](https://github.com/Shikamaakuma/TAPP/blob/main/doc/installation-guide.md) entnommen werden.
+
+Das Deployment funktioniert automatisiert. GitHub-Actions wird hauptsächlich für die Durchführung der automatisierten Tests verwendet.
+Dank eines Push-Triggers wird dann automatisch auf dem Server mittels Jenkins ein Gradle Build durchgeführt und auf dem Server deployed.
+
+Durch das, dass alle zuvor generierten Versionen von *TAPP* auf dem Server kopiert und abgespeichert werden, kann bei einem Fehlerhaften Release mit nur wenig Aufwand eine vorherige Version aufgeschaltet werden.
+
+Um den Ablauf des automatischen Deployments etwas zu visualisieren, unten ein Ablaufdiagramm.
+
+![deployment](https://raw.githubusercontent.com/Shikamaakuma/TAPP/documentation/doc/deployment.png)
 
 # Operation und Support
 TODO: Matthias
