@@ -189,20 +189,12 @@ Um den Ablauf des automatischen Deployments etwas zu visualisieren, unten ein Ab
 ![deployment](https://raw.githubusercontent.com/Shikamaakuma/TAPP/documentation/doc/deployment.png)
 
 # Operation und Support
-TODO: Matthias
->Nahezu alle Systeme müssen betrieben und gewartet werden. Deshalb sollte auch eine dedizier-
-te Sektion dazu im Guidebook enthalten sein die explizit beschreibt, wie die Systeme überwacht,
-betrieben und administriert werden müssen.
-Folgende Fragen sollten in diesem Teil angesprochen werden:
->- Ist definiert, welche Überwachungs- und Support-Funktionen die Software unterstützt?
->- Wie wird das auf allen Schichten der Anwendung sichergestellt?
->- Wo werden Fehler und Statusinformationen gelogged?
->- Wie werden die Daten/Logs ausgewertet/aufbewahrt?
->- Gibt es manuelle Administrationsaufgaben?
->- Muss bei einer Konfigurationsänderung das System neu gestartet werden?
->- etc.
->
->Der Operation und Support Teil sollte im Guidebook auf jeden Fall enthalten sein.
+Da *TAPP* mittels Systemd läuft, werden automatisch alle geloggten meldungen mittels *journalctl* auffindbar sein.
+
+Überwachungen über das System sind aktuell keine Implementiert. Aktuell sind unsere Kunden die Informationsquelle, ob das System funktioniert oder nicht, muss aber natürlich durch das weiterführen des Projekts dringend erledigt werden.
+
+Manuelle Administrationsaufgaben treten vor allem für regelmässige Systemupdates des Servers auf. Falls konfigurationen von *TAPP* verändert werden, muss es mittels ```systemctl restart tapp``` neu gestartet werden.
+Bei einem Serverneustart wird durch systemd automatisch dafür gesorgt, dass auch die Applikation wieder hochfährt.
 
 
 # Decision Log
