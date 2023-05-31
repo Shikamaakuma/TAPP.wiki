@@ -135,22 +135,21 @@ antwortet werden:
 > **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Phasen.
 
 Die Applikation besteht aus drei Hauptkomponenten, dem Frontend, dem Backend und der Datenbank.  
-
-Das __Frontend__ ist in Flutter entwickelt.
-
  
 
 ## Component
 
 ### Frontend
 ![structurizr-1-Components(2)](https://github.com/Shikamaakuma/TAPP/assets/80001705/01fe269d-e772-44ef-bd12-be051aaf6995)
-
-
 > **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Phasen.
+
+Das Frontend ist gemäss den Standarts von Flutter aufgebaut. Die Komponenten der UI sind die Views, welche das Ausehen der UI beschreiben. Jede View hat einen Controller und eine View hört auf Änderungen der Daten in diesem. Ein Controller lädt die benätigten Daten aus einem Service und hört auf Änderungen in diesem. Müssen diese Daten durch eine Aktion geändert werden, geschieht dies über ein Feature. Dieses lädt oder sendet die Daten durch einen ApiProvider an das Backend, speichert sie mit einem LocalStorageProvider lokal und ändert die Daten im Service.
 
 ### Backend
 ![structurizr-1-Api](https://github.com/Shikamaakuma/TAPP/assets/80001705/ae610b85-37da-42cc-9f0e-b6b52904e5dc)
 
+Das Backend ist gemäss den Standarts von SpringBoot aufgebaut. Die REST Endpoint sind in den Controllern definiert. Durch die Repositories werden die Models aus der Datenbank geladen.
+Das Schema der Datenbank ist durch die Models definiert.
 
 
 # Externe Schnittstellen
