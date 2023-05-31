@@ -141,15 +141,15 @@ Die Applikation besteht aus drei Hauptkomponenten, dem Frontend, dem Backend und
 
 ### Frontend
 ![structurizr-1-Components(2)](https://github.com/Shikamaakuma/TAPP/assets/80001705/01fe269d-e772-44ef-bd12-be051aaf6995)
-> **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Phasen.
+> **_NOTE:_**  Rote Komponenten sind geplante Elemente für weitere Entwicklungsphasen.
 
-Das Frontend ist gemäss den Standarts von Flutter aufgebaut. Die Komponenten der UI sind die Views, welche das Ausehen der UI beschreiben. Jede View hat einen Controller und eine View hört auf Änderungen der Daten in diesem. Ein Controller lädt die benätigten Daten aus einem Service und hört auf Änderungen in diesem. Müssen diese Daten durch eine Aktion geändert werden, geschieht dies über ein Feature. Dieses lädt oder sendet die Daten durch einen ApiProvider an das Backend, speichert sie mit einem LocalStorageProvider lokal und ändert die Daten im Service.
+Das Frontend ist gemäss den Standarts von Flutter aufgebaut. Die Komponenten der UI sind die Views, welche das Ausehen der UI beschreiben. Jede View hat einen Controller und eine View hört auf Änderungen der Daten in diesem. Ein Controller lädt die benötigten Daten aus einem Service und hört auf Änderungen in diesem. Müssen diese Daten durch eine Aktion geändert werden, geschieht dies über ein Feature. Dieses lädt oder sendet die Daten durch einen API Provider an das Backend, speichert sie mit einem LocalStorageProvider lokal und ändert die Daten im Service.
 
 ### Backend
 ![structurizr-1-Api](https://github.com/Shikamaakuma/TAPP/assets/80001705/ae610b85-37da-42cc-9f0e-b6b52904e5dc)
 
-Das Backend ist gemäss den Standarts von SpringBoot aufgebaut. Die REST Endpoint sind in den Controllern definiert. Durch die Repositories werden die Models aus der Datenbank geladen.
-Das Schema der Datenbank ist durch die Models definiert.
+Das Backend ist gemäss den Standards von SpringBoot aufgebaut. Die REST-Endpoints sind in den Controllern definiert. Durch die Repositories werden die Models aus der Datenbank geladen.
+Das Schema der Datenbank wird durch die Models definiert.
 
 
 # Externe Schnittstellen
@@ -179,7 +179,7 @@ werden.
 Zur Kommunkation zwischen Backend und Frontend wird eine REST-Schnittstelle bereitgestellt.  
 Dies ermöglich es, das Frontend beliebig zu wählen, ohne dass Anpassungen am Backend notwendig wären.   
 Einzige Voraussetzung ist dabei natürlich, dass das Frontend auch über eine REST-Schnittstelle kommunizieren kann.   
-Die Kommunikation erfolgt synchron.  
+Die Kommunikation erfolgt synchron.    
 Die Daten werden als JSON Objekte ausgetauscht. Auch Bilder können so übertragen werden.
   
 Der Aufbau der URL folgt dem Prinzip:   
@@ -199,26 +199,28 @@ Die http-Methoden werden dabei wie folgt eingesetzt:
 * GET: Für datenabrufende Anfragen  
 * POST: Für Anfragen, die Modelle neu hinzufügen oder bestehende Modelle modifizieren
 * DELETE: Für Anfragen, die Daten (Modelle) löschen 
+
+Die POST-Methoden sind, im Gegensatz zu GET und DELETE, nicht idempotent.
  
 Bei einer Weiterentwicklung wäre es konsequenter UPDATE für das modifizieren von Modellen zu verwenden. Ausserdem müssten die Pfade konsequenter umgesetzt werden. Zum momentanen Zeitpunkt wird bei einigen Abfragen /{tenantID}/athlete/{athleteID} eingesetzt bei anderen jedoch 
 /{tenantID}/athletes/{athleteID}. Der Grundgedanke athlete einzusetzen, wenn es nur einen Athleten betrifft und athletes, falls mehrere betroffen sind/sein können, wurde nicht konsequent umgesetzt, darum wäre es besser auf nur eine Form zu setzen. Dies würde die Benutzung  der API intuitiver gestalten. Zusätzlich wäre es sinnvoll, die Modellnamen konsequent zu verwenden, also z.B. immer 
 > https://{Server-IP}/api/v1/{tenantID}/**athlete**/....   
 
-für Abfragen, die das Modell Athlete betreffen.  
+für Abfragen, die das Model Athlete betreffen.  
 
-Änderungen am Interface müssen mit den Frontend-Entwicklern abgesprochen werden. Bei einem produktiven Betrieb mit externen Frontendbetreibern könnten Änderungen der Abfrage-URL parallel mittels neuen Versionsnummern erfolgen. Ein API-Nutzer müsste so nicht sofort umstellen, sondern hätte Zeit allfällige Anpassungen am Frontend vorzunehmen.
+Änderungen am Interface müssen mit den Frontend-Entwicklern abgesprochen werden. Bei einem produktiven Betrieb mit externen Frontendbetreibern könnten Änderungen der Abfrage-URL parallel mittels neuen Versionsnummern erfolgen. Ein API-Nutzer müsste so nicht sofort umstellen, sondern hätte Zeit allfällige Anpassungen am Frontend vorzunehmen. Der Betrieb der REST-Schnittstelle erfolgt nach dem Best-Effort-Prinzip und hat kein SLA.
 
-REST-Zugriffe erfolgen momentan unauthentifiziert.
+REST-Zugriffe erfolgen momentan unauthentifiziert. Eine Benutzerauthentifzierung, mit der die API-Zugriffe beschränkt werden könnten,rest wäre für einen nächsten Entwicklungsschritt geplant.
 
 
 # Data
-Das DatenModel ist relativ simpel:
+Das Datenmodel ist relativ simpel:
 ![DB_Diagramm drawio](https://github.com/Shikamaakuma/TAPP/assets/43117363/bcf4eeef-2a66-4cf2-b9a5-555313812dfd)
 
 
 Gespeichert werden die Daten auf unserem Server an der ZHAW.
-Da wir zur Zeit nur mit test-daten arbeiten, haben wir Data-Ownership noch nicht definiert.
-Auch Archivierung und Backup strategie gibt es noch keine.
+Da wir zur Zeit nur mit Testdaten arbeiten, haben wir Data Ownership noch nicht definiert.
+Auch Archivierungs- und Backup-Strategie gibt es noch keine.
 
 # Infrastrukturarchitektur
 TODO: Matthias
@@ -276,21 +278,9 @@ Folgende Fragen sollten in diesem Teil angesprochen werden:
 
 
 # Decision Log
->Schlussendlich sollten wichtige Entscheidungen betreffend Technologie (z.B. Produkte, Frame-
-works, etc.) und Architektur (z.B. Softwarestruktur, Still, Patterns, etc.), die während der Entwick-
-lung getroffen wurden, festgehalten werden. Dies ermöglicht später im Betrieb oder bei der Wei-
-terentwicklung nachzuvollziehen warum diese Entscheidung getroffen wurde.
-Beispiele für Inhalte:
->- Warum wurde Technologie / Framework X gegenüber Y vorgezogen?
->- Wie wurde die Entscheidung untermauert? (evaluation, proof of concept, performance test-
-ing, ...)
->- Warum wurde die betreffende Softwarearchitektur gewählt? Welche anderen Optionen wur-
-den geprüft?
->
->Die Beschreibung soll kurzgehalten werden (1 Abschnitt pro Entscheidung)
 
 Für das automatische Deployment setzen wir auf eine Kombination von Github Actions und Jenkins. Die Verwendung von Github Actions dient des Testings und somit der Kontrolle, bevor Branches gemerged werden. Zusätzlich wird Github Actions auch für die [statische Code-Analyse](https://sonarcloud.io/project/overview?id=Shikamaakuma_TAPP) eingesetzt, was nicht so leicht mit Jenkins gemacht werden konnte.
-Der Einsatz von Jenkins war nicht unumstritten, da viele, oder eventuell sogar alle der Funktionalitäten auch mit Github Actions möglich wären. Da schon Erfahrung mit Jenkins im Team vorhanden ist, haben wir uns entschieden, auch Jenkins einzusetzen. Da das automatische Deployment so funktioniert, sahen wir keinen Grund mehr nur noch auf Github Actions zu setzen. Die Verwendung von Github Actions dient des Testings und somit der Kontrolle
+Der Einsatz von Jenkins war nicht unumstritten, da viele, oder eventuell sogar alle, der Funktionalitäten auch mit Github Actions möglich wären. Da schon Erfahrung mit Jenkins im Team vorhanden ist, haben wir uns entschieden, auch Jenkins einzusetzen. Da das automatische Deployment so funktioniert, sahen wir keinen Grund mehr nur noch auf Github Actions zu setzen.
 
 Als Frontend setzen wir Flutter ein. Ursprünglich wollten wir Node.js einsetzen, waren dann aber unsicher, ob wir überhaupt ein zusätzliches Frontend benötigen. Es ist ja auch möglich die View direkt mit Spring Boot zu erstellen, was wir für einen ersten Test auch gemacht haben. Da ein Teammitglied sich für Flutter als Frontend eingesetzt hat, und auch entsprechende Erfahrung damit besitzt, haben wir uns schliesslich dafür entschieden, nachdem ein Test damit erfolgreich verlaufen ist. Vorteil dabei ist, dass die Bedienoberfläche ohne grossen zusätzlichen Aufwand gut aussieht.    
 
