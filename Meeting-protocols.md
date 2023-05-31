@@ -1,3 +1,21 @@
+## Meeting 28.05.2023, 11:00 - 12:40
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli, schoekai  Recorder: pfeffma1  
+### Meeting discussion points
+- Last work on the final report
+- Report needs some last tweaks before being ready to be uploaded in the afternoon  
+
+## Meeting 27.05.2023, 11:00 - 12:40
+
+Location: online  
+Attendee: kochma2, pfeffma1, wiedloli  Recorder: pfeffma1  
+### Meeting discussion points
+- Work on different chapters in the final report
+- additional work needed has been assigned 
+Next meeting for final report with kochma2, wieloli and pfeffma1: Sunday, 11:00 
+
+
 ## Meeting 25.05.2023, 18:00 - 19:00
 
 Location: online  
@@ -8,7 +26,7 @@ Attendee: kochma2, pfeffma1, wiedloli, schoekai  Recorder: pfeffma1
 Software guidebook
 - schoekai: chapter tests
 - kochma2: installation
-- all chapters have been assigned and the responible persons noted in the text
+- all chapters have been assigned and the responsible persons noted in the text
 
 Next meeting for final report with kochma2, wieloli and pfeffma1: Saturday, 11:00 
 
