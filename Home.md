@@ -9,3 +9,5 @@
 [Retroperspective](https://github.com/Shikamaakuma/TAPP/wiki/Retroperspective)
 
 [Software guidebook](https://github.com/Shikamaakuma/TAPP/wiki/Software-guidebook)
+
+[Testing](https://github.com/Shikamaakuma/TAPP/wiki/Testing)
