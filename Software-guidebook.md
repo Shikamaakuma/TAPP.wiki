@@ -148,33 +148,10 @@ Das Frontend ist gemäss den Standarts von Flutter aufgebaut. Die Komponenten de
 ### Backend
 ![structurizr-1-Api](https://github.com/Shikamaakuma/TAPP/assets/80001705/ae610b85-37da-42cc-9f0e-b6b52904e5dc)
 
-Das Backend ist gemäss den Standards von SpringBoot aufgebaut. Die REST-Endpoints sind in den Controllern definiert. Durch die Repositories werden die Models aus der Datenbank geladen.
-Das Schema der Datenbank wird durch die Models definiert.
+Das Backend ist gemäss den Standards von SpringBoot aufgebaut. Das Schema der Datenbank wird durch die Models mittels Jakarta Persistence API (JPA) definiert und durch Hibernate automatisch in der PostgreSQL-Datenbank erstellt. Repositories stellen ein Interface für die Datenbankabfrage mittels JPA bereit. Jedes Model besitzt einen Controller, in dem die REST-Endpoints definiert sind.
 
 
 # Externe Schnittstellen
-TODO: Markus
->Schnittstelle, insbesondere externe, sind oft die risikoreichsten Elemente einer Software. Es ist
-deshalb oft sinnvoll zusammenzufassen, welche Interfaces wie verwendet werden.  
-Folgende Fragen sollte diese Sektion beantworten:
->- Was sind die externen Schlüssel-Schnittstellen?
->- Externe Schnittstellen, die Sie konsumieren
->- APIs die Sie für externe Systeme anbieten
->- Dateien, die sie exportieren/importieren
->- Wurde die Schnittstelle aus technischer Sicht durchdacht?
->- Technische Definition
->- Kommunikationsparadigma (REST, RPC, Pub/Sub)
->- Nachrichtenformat
->- Synchron/asynchron
->- Sind asynchrone Nachrichten garantiert?
->- Ist das Interface Idempotent?
->- Wurde die Schnittstelle aus nicht technischer Sicht durchdacht?
->- Wer ist zuständig (Ownership)
->- Wie werden Änderungen am Interface gehandhabt?
->- Sind SLAs vorhanden?
->
->Dieses Kapitel muss enthalten sein, sofern externe Schnittstellen konsumiert oder angeboten
-werden.
 
 Zur Kommunkation zwischen Backend und Frontend wird eine REST-Schnittstelle bereitgestellt.  
 Dies ermöglich es, das Frontend beliebig zu wählen, ohne dass Anpassungen am Backend notwendig wären.   
