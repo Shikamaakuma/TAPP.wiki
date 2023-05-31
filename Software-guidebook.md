@@ -212,21 +212,11 @@ REST-Zugriffe erfolgen momentan unauthentifiziert.
 
 
 # Data
-TODO: Kai
->In den bisherigen Sektionen war der Fokus nicht primär auf die Daten gerichtet, obwohl diese in
-modernen Systemen eine essenzielle Rolle spielen. Ziel dieser Sektion ist die Informationen zu
-dokumentieren, die aus Datenperspektive wichtig sind.
-Auch hier soll jede Sektion kurzgehalten werden. Eventuell ein Entity-Relationship Diagramm,
-wenn es dem Leser hilft.
->- Wie sieht das Datenmodell aus?
->- Wo sind die Daten gespeichert?
->- Wer ist verantwortlich für die Daten (Ownership)?
->- Was ist das Mengengerüst? Wie viel welcher Daten fallen an?
->- Archivierung und Backup Strategien
->
->Dies ist ein optionales Kapitel, das nur verwendet wird, wenn notwendig. Bei Daten-getriebenen
-Systemen jedoch sehr häufig der Fall.
+Das DatenModel ist relativ simpel:
 
+Gespeichert werden die Daten auf unserem Server an der ZHAW.
+Da wir zur Zeit nur mit test-daten arbeiten, haben wir Data-Ownership noch nicht definiert.
+Auch Archivierung und Backup strategie gibt es noch keine.
 # Infrastrukturarchitektur
 TODO: Matthias
 >Während der grösste Teil des Guidebooks sich mit der Software selber beschäftigt, wird hier die
