@@ -188,6 +188,9 @@ Um den Ablauf des automatischen Deployments etwas zu visualisieren, unten ein Ab
 
 ![deployment](https://raw.githubusercontent.com/Shikamaakuma/TAPP/documentation/doc/deployment.png)
 
+# Testing
+Die API wird Mittels POSTMAN getested. Grundsätzlich werden bei allen Schnittstellen der API die Grundfunktionalität (Positive tests/ gibt ein korrektes Request die erwartete antwort) getested. Bei Feldern mit Validierungsbedarf (Wie z.b. E-Mail adressen) wird ausserdem noch getested ob falsche requests abgelehnt werden.
+
 # Operation und Support
 Da *TAPP* mittels Systemd läuft, werden automatisch alle geloggten meldungen mittels *journalctl* auffindbar sein.
 
